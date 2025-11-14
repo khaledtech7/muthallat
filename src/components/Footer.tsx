@@ -147,13 +147,13 @@ export const Footer = () => {
             </a>
             | 
             <a 
-              href="https://wa.me/967770370248?text=مرحباً%20وهيب،%20أرغب%20في%20الاستفسار%20عن%20خدماتكم" 
+              href="https://wa.me/966551308190?text=مرحباً%20حبيب،%20أرغب%20في%20الاستفسار%20عن%20خدماتكم" 
               target="_blank" 
               rel="noopener noreferrer"
               className="mx-2 hover:text-primary transition-colors duration-300 font-bold text-xl"
               style={{ color: '#d1a347' }}
             >
-              Waheeb Al-Hadi
+                Habeb Aloraigi
             </a>
           </div>
         </div>
