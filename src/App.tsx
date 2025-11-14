@@ -5,7 +5,6 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import FloatingButtons from "./components/FloatingButtons";
-
 // Lazy load pages for code splitting
 const Index = lazy(() => import("./pages/Index"));
 const NotFound = lazy(() => import("./pages/NotFound"));
@@ -17,7 +16,7 @@ const WarehousesDetailPage = lazy(() => import("./pages/WarehousesDetailPage"));
 const CladdingPage = lazy(() => import("./pages/CladdingPage"));
 const DoorsPage = lazy(() => import("./pages/DoorsPage"));
 const LaserShuttersPage = lazy(() => import("./pages/LaserShuttersPage"));
-
+const WoodCladdingPage = lazy(() => import("./pages/WoodCladdingPage"));
 const queryClient = new QueryClient();
 
 // Loading fallback component
@@ -47,7 +46,7 @@ const App = () => (
             <Route path="/cladding-detail" element={<CladdingPage />} />
             <Route path="/doors-detail" element={<DoorsPage />} />
             <Route path="/LaserShutters-detail" element={<LaserShuttersPage/>} />
-
+            <Route path="/woodcladding-detail" element={<WoodCladdingPage />} />
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
             <Route path="*" element={<NotFound />} />
           </Routes>

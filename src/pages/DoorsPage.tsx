@@ -44,17 +44,17 @@ const DoorsPage = () => {
     {
       title: "تلبيس بورق بديل الخشب (PVC)",
       description: "يُعد ورق الـ PVC من أكثر الطرق شيوعًا في تلبيس الأبواب، حيث يتم تغطية الباب بطبقة رقيقة من هذا الورق الذي يشبه الخشب في المظهر. يتميز بتكلفة منخفضة، مقاومة للرطوبة، وسهولة التنظيف والصيانة.",
-      image: "/doors/1.webp"
+      image: "/doors1/2.webp"
     },
     {
       title: "تلبيس بالقشرة الخشبية (Veneer)",
       description: "تستخدم شرائح رقيقة من الخشب الطبيعي تُسمى 'القشرة' لتغليف الباب بالكامل، مما يعطي مظهر الخشب الطبيعي مع تكلفة أقل من الخشب الكامل. تتميز بمظهر طبيعي وفاخر ومتانة جيدة.",
-      image: "/doors/2.webp"
+      image: "/doors1/3.webp"
     },
     {
       title: "تلبيس بألواح MDF",
       description: "تُستخدم ألواح MDF أو HDF كطبقة تغطية للأبواب، حيث يتم تصنيع هذه الألواح بمختلف التصاميم، مثل النقشات أو الخطوط، ثم تلصق على الباب. تتميز بإمكانية تصميم أشكال ونقوش متنوعة وتكلفة مناسبة.",
-      image: "/doors/1.webp"
+      image: "/doors1/4.webp"
     },
   ];
 
@@ -89,7 +89,7 @@ const DoorsPage = () => {
       <section 
         className="relative pt-32 pb-24 overflow-hidden"
         style={{
-          backgroundImage: 'url(/doors/1.webp)',
+          backgroundImage: 'url(/doors1/1.webp)',
           backgroundSize: 'cover',
           backgroundPosition: 'center',
           backgroundAttachment: 'fixed'
@@ -119,7 +119,7 @@ const DoorsPage = () => {
                 style={{ backgroundColor: '#d1a347', borderColor: '#d1a347', color: '#fff' }}
                 asChild
               >
-                <a href="https://wa.me/966552132619" target="_blank" rel="noopener noreferrer">
+                <a href="https://wa.me/966536986956" target="_blank" rel="noopener noreferrer">
                   <MessageCircle className="w-6 h-6" />
                   تواصل عبر واتساب
                 </a>
@@ -131,7 +131,7 @@ const DoorsPage = () => {
                 className="text-lg px-8 py-6 gap-3 font-bold bg-white/10 backdrop-blur-md border-2 border-white text-white hover:bg-white hover:text-black shadow-2xl transition-all duration-300"
                 asChild
               >
-                <a href="tel:0552132619">
+                <a href="tel:0536986956">
                   <Phone className="w-6 h-6" />
                   اتصل الآن
                 </a>
@@ -263,7 +263,7 @@ const DoorsPage = () => {
       <section 
         className="py-24 relative overflow-hidden"
         style={{
-          backgroundImage: 'url(/doors/2.webp)',
+          backgroundImage: 'url(/doors1/1.webp)',
           backgroundSize: 'cover',
           backgroundPosition: 'center',
           backgroundAttachment: 'fixed'
@@ -287,7 +287,7 @@ const DoorsPage = () => {
                 style={{ backgroundColor: '#d1a347', color: '#fff' }}
                 asChild
               >
-                <a href="https://wa.me/966552132619" target="_blank" rel="noopener noreferrer">
+                <a href="https://wa.me/966536986956" target="_blank" rel="noopener noreferrer">
                   <MessageCircle className="w-6 h-6" />
                   تواصل عبر واتساب
                 </a>
@@ -298,9 +298,9 @@ const DoorsPage = () => {
                 className="text-lg px-10 py-7 gap-3 font-bold bg-white text-black hover:bg-gray-100 shadow-2xl transition-all duration-300"
                 asChild
               >
-                <a href="tel:0552132619">
+                <a href="tel:0536986956">
                   <Phone className="w-6 h-6" />
-                  0552132619
+                  0536986956
                 </a>
               </Button>
             </div>

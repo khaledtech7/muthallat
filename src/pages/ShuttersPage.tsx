@@ -44,17 +44,17 @@ const ShuttersPage = () => {
     {
       title: "سواتر قماش",
       description: "تُستخدم سواتر القماش بشكل واسع في المناطق الخارجية، حيث تُركب لتحجب الرؤية وتوفر الحماية من أشعة الشمس الحارقة. تتميز بسهولة التركيب وقابلية النقل، كما أنها مصممة لتتحمل الظروف الجوية المتنوعة.",
-      image: "/shutters/1.webp"
+      image: "/shutters1/2.webp"
     },
     {
       title: "سواتر حديد",
       description: "تُعرف سواتر الحديد بصلابتها ومتانتها العالية، وهي مثالية لتأمين الأحواش والمساحات الخارجية. يتم تركيبها بحيث تُمنح الأمان والخصوصية، بالإضافة إلى إمكانية تصميمها بأشكال جمالية تناسب مختلف الأذواق.",
-      image: "/shutters/2.webp"
+      image: "/shutters1/3.webp"
     },
     {
       title: "سواتر خشب",
       description: "تُضفي سواتر الخشب مظهرًا دافئًا وطبيعيًا على المكان، وتُستخدم في المناطق الداخلية والخارجية. يتم تجهيزها بمعالجات مقاومة للرطوبة والحشرات لضمان دوامها لفترات طويلة.",
-      image: "/shutters/1.webp"
+      image: "/shutters1/4.webp"
     },
   ];
 
@@ -89,7 +89,7 @@ const ShuttersPage = () => {
       <section 
         className="relative pt-32 pb-24 overflow-hidden"
         style={{
-          backgroundImage: 'url(/shutters/1.webp)',
+          backgroundImage: 'url(/shutters1/1.webp)',
           backgroundSize: 'cover',
           backgroundPosition: 'center',
           backgroundAttachment: 'fixed'
@@ -119,7 +119,7 @@ const ShuttersPage = () => {
                 style={{ backgroundColor: '#d1a347', borderColor: '#d1a347', color: '#fff' }}
                 asChild
               >
-                <a href="https://wa.me/966552132619" target="_blank" rel="noopener noreferrer">
+                <a href="https://wa.me/966536986956" target="_blank" rel="noopener noreferrer">
                   <MessageCircle className="w-6 h-6" />
                   تواصل عبر واتساب
                 </a>
@@ -131,7 +131,7 @@ const ShuttersPage = () => {
                 className="text-lg px-8 py-6 gap-3 font-bold bg-white/10 backdrop-blur-md border-2 border-white text-white hover:bg-white hover:text-black shadow-2xl transition-all duration-300"
                 asChild
               >
-                <a href="tel:0552132619">
+                <a href="tel:0536986956">
                   <Phone className="w-6 h-6" />
                   اتصل الآن
                 </a>
@@ -263,7 +263,7 @@ const ShuttersPage = () => {
       <section 
         className="py-24 relative overflow-hidden"
         style={{
-          backgroundImage: 'url(/shutters/2.webp)',
+          backgroundImage: 'url(/shutters1/1.webp)',
           backgroundSize: 'cover',
           backgroundPosition: 'center',
           backgroundAttachment: 'fixed'
@@ -287,7 +287,7 @@ const ShuttersPage = () => {
                 style={{ backgroundColor: '#d1a347', color: '#fff' }}
                 asChild
               >
-                <a href="https://wa.me/966552132619" target="_blank" rel="noopener noreferrer">
+                <a href="https://wa.me/966536986956" target="_blank" rel="noopener noreferrer">
                   <MessageCircle className="w-6 h-6" />
                   تواصل عبر واتساب
                 </a>
@@ -298,9 +298,9 @@ const ShuttersPage = () => {
                 className="text-lg px-10 py-7 gap-3 font-bold bg-white text-black hover:bg-gray-100 shadow-2xl transition-all duration-300"
                 asChild
               >
-                <a href="tel:0552132619">
+                <a href="tel:0536986956">
                   <Phone className="w-6 h-6" />
-                  0552132619
+                  0536986956
                 </a>
               </Button>
             </div>

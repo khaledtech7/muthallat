@@ -44,17 +44,17 @@ const SandwichPanelPage = () => {
     {
       title: "عزل حراري وصوتي ممتاز",
       description: "ألواح الساندوتش بانل توفر عزلًا حراريًا وصوتيًا استثنائيًا، مما يحافظ على درجة الحرارة المناسبة داخل المباني ويقلل من الضوضاء الخارجية. هذا يجعلها الخيار المثالي للمستودعات، المصانع، والمباني التجارية.",
-      image: "/SandwichPanel/1.webp"
+      image: "/SandwichPanel1/2.webp"
     },
     {
       title: "تركيب سريع وسهل",
       description: "بفضل تصميمها الذكي، يمكن تركيب ألواح الساندوتش بانل بسرعة كبيرة مقارنة بطرق البناء التقليدية. هذا يوفر الوقت والجهد ويقلل من تكاليف العمالة، مما يجعلها حلًا اقتصاديًا فعالًا للمشاريع المختلفة.",
-      image: "/SandwichPanel/2.webp"
+      image: "/SandwichPanel1/3.webp"
     },
     {
       title: "متانة ومقاومة عالية",
       description: "تتميز ألواح الساندوتش بانل بمقاومتها العالية للعوامل الجوية القاسية، الرطوبة، والحرائق في بعض الأنواع المطورة. خفة وزنها تسهل النقل والتركيب دون الحاجة لأساسات ثقيلة، مع ضمان ديمومة طويلة.",
-      image: "/SandwichPanel/1.webp"
+      image: "/SandwichPanel1/4.webp"
     },
   ];
 
@@ -89,7 +89,7 @@ const SandwichPanelPage = () => {
       <section 
         className="relative pt-32 pb-24 overflow-hidden"
         style={{
-          backgroundImage: 'url(/SandwichPanel/1.webp)',
+          backgroundImage: 'url(/SandwichPanel1/1.webp)',
           backgroundSize: 'cover',
           backgroundPosition: 'center',
           backgroundAttachment: 'fixed'
@@ -120,7 +120,7 @@ const SandwichPanelPage = () => {
                 style={{ backgroundColor: '#d1a347', borderColor: '#d1a347', color: '#fff' }}
                 asChild
               >
-                <a href="https://wa.me/966552132619" target="_blank" rel="noopener noreferrer">
+                <a href="https://wa.me/966536986956" target="_blank" rel="noopener noreferrer">
                   <MessageCircle className="w-6 h-6" />
                   تواصل عبر واتساب
                 </a>
@@ -132,7 +132,7 @@ const SandwichPanelPage = () => {
                 className="text-lg px-8 py-6 gap-3 font-bold bg-white/10 backdrop-blur-md border-2 border-white text-white hover:bg-white hover:text-black shadow-2xl transition-all duration-300"
                 asChild
               >
-                <a href="tel:0552132619">
+                <a href="tel:0536986956">
                   <Phone className="w-6 h-6" />
                   اتصل الآن
                 </a>
@@ -267,7 +267,7 @@ const SandwichPanelPage = () => {
       <section 
         className="py-24 relative overflow-hidden"
         style={{
-          backgroundImage: 'url(/SandwichPanel/2.webp)',
+          backgroundImage: 'url(/SandwichPanel1/1.webp)',
           backgroundSize: 'cover',
           backgroundPosition: 'center',
           backgroundAttachment: 'fixed'
@@ -291,7 +291,7 @@ const SandwichPanelPage = () => {
                 style={{ backgroundColor: '#d1a347', color: '#fff' }}
                 asChild
               >
-                <a href="https://wa.me/966552132619" target="_blank" rel="noopener noreferrer">
+                <a href="https://wa.me/966536986956" target="_blank" rel="noopener noreferrer">
                   <MessageCircle className="w-6 h-6" />
                   تواصل عبر واتساب
                 </a>
@@ -302,9 +302,9 @@ const SandwichPanelPage = () => {
                 className="text-lg px-10 py-7 gap-3 font-bold bg-white text-black hover:bg-gray-100 shadow-2xl transition-all duration-300"
                 asChild
               >
-                <a href="tel:0552132619">
+                <a href="tel:0536986956">
                   <Phone className="w-6 h-6" />
-                  0552132619
+                  0536986956
                 </a>
               </Button>
             </div>

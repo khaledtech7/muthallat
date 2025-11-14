@@ -10,45 +10,45 @@ import laserImg from "@/assets/features/laser.png";
 
 const features = [
   {
-    image: warehouseImg,
-    title: "تصميم وتنفيذ هناجر ومستودعات",
+    image: "/features1/1.webp",
+        title: "تصميم وتنفيذ هناجر ومستودعات",
     description: "بأنواعها (صناعية – تجارية – زراعية)"
   },
   {
-    image: canopyImg,
+    image: "/features1/2.webp",
     title: "تركيب مظلات مواقف سيارات",
     description: "(قماش، حديد، ألمنيوم، ساندوتش بانل)"
   },
   {
-    image: doorImg,
+    image: "/features1/3.webp",
     title: "حدادة أبواب وشبابيك",
     description: "بتصاميم حديثة ومتينة"
   },
   {
-    image: woodAltImg,
+    image: "/features1/4.webp",
     title: "تلبيس أبواب بديل الخشب",
     description: "بتشطيبات أنيقة وعزل ممتاز"
   },
 
   {
-    image: claddingImg,
-    title: "تركيب تكسيات خارجية وداخلية",
-    description: "بأشكال وخامات متعددة"
+    image: "/features1/5.webp",
+    title: "برجولات وجلسات خشبية",
+    description: "بأشكال متعددة"
   },
   {
-    image: fenceImg,
+    image: "/features1/6.webp",
     title: "سواتر شرائح حديد ومجلفن",
     description: "لحماية الخصوصية بأشكال عصرية"
   },
   {
-    image: landFenceImg,
+    image: "/features1/7.webp",
     title: "تحويش أراضي",
     description: "بأسوار خرسانية أو معدنية مع ضمان الجودة"
   },
   {
-    image: laserImg,
-    title: "سواتر ليزر حديثة",
-    description: "خصوصية وأناقة تجمعها سواتر الليزر العصرية"
+    image: "/features1/8.webp",
+    title: "ساندويش بانل  ",
+    description: " قوة وعزل يجمعها الساندويش بانل العصري "
   }
 ];
 

@@ -14,18 +14,18 @@ import { Play, Pause } from "lucide-react";
 import { Button } from "./ui/button";
 
 const galleryImages = [
-  { src: "/Gallery/1.webp", alt: "صورة من معرض أعمالنا 1" },
-  { src: "/Gallery/2.webp", alt: "صورة من معرض أعمالنا 2" },
-  { src: "/Gallery/3.webp", alt: "صورة من معرض أعمالنا 3" },
-  { src: "/Gallery/4.webp", alt: "صورة من معرض أعمالنا 4" },
-  { src: "/Gallery/5.webp", alt: "صورة من معرض أعمالنا 5" },
-  { src: "/Gallery/6.webp", alt: "صورة من معرض أعمالنا 6" },
-  { src: "/Gallery/7.webp", alt: "صورة من معرض أعمالنا 7" },
-  { src: "/Gallery/8.webp", alt: "صورة من معرض أعمالنا 8" },
-  { src: "/Gallery/9.webp", alt: "صورة من معرض أعمالنا 9" },
-  { src: "/Gallery/10.webp", alt: "صورة من معرض أعمالنا 10" },
-  { src: "/Gallery/11.webp", alt: "صورة من معرض أعمالنا 11" },
-  { src: "/Gallery/12.webp", alt: "صورة من معرض أعمالنا 12" },
+  { src: "/Gallery1/1.webp", alt: "صورة من معرض أعمالنا 1" },
+  { src: "/Gallery1/2.webp", alt: "صورة من معرض أعمالنا 2" },
+  { src: "/Gallery1/3.webp", alt: "صورة من معرض أعمالنا 3" },
+  { src: "/Gallery1/4.webp", alt: "صورة من معرض أعمالنا 4" },
+  { src: "/Gallery1/5.webp", alt: "صورة من معرض أعمالنا 5" },
+  { src: "/Gallery1/6.webp", alt: "صورة من معرض أعمالنا 6" },
+  { src: "/Gallery1/7.webp", alt: "صورة من معرض أعمالنا 7" },
+  { src: "/Gallery1/8.webp", alt: "صورة من معرض أعمالنا 8" },
+  { src: "/Gallery1/9.webp", alt: "صورة من معرض أعمالنا 9" },
+  { src: "/Gallery1/10.webp", alt: "صورة من معرض أعمالنا 10" },
+  { src: "/Gallery1/11.webp", alt: "صورة من معرض أعمالنا 11" },
+  { src: "/Gallery1/12.webp", alt: "صورة من معرض أعمالنا 12" },
 ];
 
 export const Gallery = () => {
@@ -76,7 +76,7 @@ export const Gallery = () => {
             اعمالنا بالصور 
           </h2>
           <p className="text-base sm:text-lg md:text-xl text-muted-foreground/95 max-w-3xl mx-auto leading-relaxed px-4">
-            نحن مؤسسة مقاولات متخصصة في <strong className="text-foreground font-semibold">تنفيذ أعمال الهناجر، المستودعات، المظلات، السواتر ليزر </strong> في الرياض وجميع مناطق المملكة. نمتلك خبرة طويلة وفريق عمل محترف، يضم مهندسين وفنيين مهرة يقدمون أفضل الحلول الإنشائية باستخدام <strong className="text-foreground font-semibold">خامات عالية الجودة وتقنيات حديثة</strong>.
+            نحن مؤسسة مقاولات متخصصة في <strong className="text-foreground font-semibold">تنفيذ أعمال الهناجر، المستودعات، المظلات، السواتر، برجولات وجلسات خشبية  </strong> في الرياض . نمتلك خبرة طويلة وفريق عمل محترف، يضم مهندسين وفنيين مهرة يقدمون أفضل الحلول الإنشائية باستخدام <strong className="text-foreground font-semibold">خامات عالية الجودة وتقنيات حديثة</strong>.
           </p>
         </div>
 

@@ -44,17 +44,17 @@ const CladdingPage = () => {
     {
       title: "مقاومة للعوامل الجوية والرطوبة",
       description: "تكسيات بديل الخشب (WPC) لا تتأثر بالرطوبة، الحرارة، أو الأمطار، مما يجعلها مثالية للاستخدام الخارجي في المناطق ذات الطقس المتقلب. كما أنها مقاومة للحشرات والتعفن، مما يضمن ديمومة طويلة دون الحاجة لصيانة مستمرة.",
-      image: "/cladding/1.webp"
+      image: "/cladding1/2.webp"
     },
     {
       title: "مظهر خشبي طبيعي بدون صيانة",
       description: "توفر تكسيات بديل الخشب مظهرًا جماليًا يشبه الخشب الطبيعي تمامًا، لكن دون الحاجة إلى طلاء أو معالجة دورية. متوفرة بألوان وأشكال متنوعة تناسب جميع الأذواق والديكورات، مما يجعلها خيارًا مثاليًا للواجهات والجدران الداخلية.",
-      image: "/cladding/2.webp"
+      image: "/cladding1/3.webp"
     },
     {
       title: "حل اقتصادي وصديق للبيئة",
       description: "بديل الخشب أقل تكلفة على المدى الطويل من الخشب الطبيعي، حيث لا يحتاج لصيانة أو استبدال متكرر. كما أنه صديق للبيئة لأنه مصنوع من مواد معاد تدويرها، ويوفر عزلًا حراريًا وصوتيًا ممتازًا للمباني.",
-      image: "/cladding/1.webp"
+      image: "/cladding1/4.webp"
     },
   ];
 
@@ -89,7 +89,7 @@ const CladdingPage = () => {
       <section 
         className="relative pt-32 pb-24 overflow-hidden"
         style={{
-          backgroundImage: 'url(/cladding/1.webp)',
+          backgroundImage: 'url(/cladding1/1.webp)',
           backgroundSize: 'cover',
           backgroundPosition: 'center',
           backgroundAttachment: 'fixed'
@@ -120,7 +120,7 @@ const CladdingPage = () => {
                 style={{ backgroundColor: '#d1a347', borderColor: '#d1a347', color: '#fff' }}
                 asChild
               >
-                <a href="https://wa.me/966552132619" target="_blank" rel="noopener noreferrer">
+                <a href="https://wa.me/966536986956" target="_blank" rel="noopener noreferrer">
                   <MessageCircle className="w-6 h-6" />
                   تواصل عبر واتساب
                 </a>
@@ -132,7 +132,7 @@ const CladdingPage = () => {
                 className="text-lg px-8 py-6 gap-3 font-bold bg-white/10 backdrop-blur-md border-2 border-white text-white hover:bg-white hover:text-black shadow-2xl transition-all duration-300"
                 asChild
               >
-                <a href="tel:0552132619">
+                <a href="tel:0536986956">
                   <Phone className="w-6 h-6" />
                   اتصل الآن
                 </a>
@@ -267,7 +267,7 @@ const CladdingPage = () => {
       <section 
         className="py-24 relative overflow-hidden"
         style={{
-          backgroundImage: 'url(/cladding/2.webp)',
+          backgroundImage: 'url(/cladding1/1.webp)',
           backgroundSize: 'cover',
           backgroundPosition: 'center',
           backgroundAttachment: 'fixed'
@@ -291,7 +291,7 @@ const CladdingPage = () => {
                 style={{ backgroundColor: '#d1a347', color: '#fff' }}
                 asChild
               >
-                <a href="https://wa.me/966552132619" target="_blank" rel="noopener noreferrer">
+                <a href="https://wa.me/966536986956" target="_blank" rel="noopener noreferrer">
                   <MessageCircle className="w-6 h-6" />
                   تواصل عبر واتساب
                 </a>
@@ -302,9 +302,9 @@ const CladdingPage = () => {
                 className="text-lg px-10 py-7 gap-3 font-bold bg-white text-black hover:bg-gray-100 shadow-2xl transition-all duration-300"
                 asChild
               >
-                <a href="tel:0552132619">
+                <a href="tel:0536986956">
                   <Phone className="w-6 h-6" />
-                  0552132619
+                  0536986956
                 </a>
               </Button>
             </div>

@@ -4,7 +4,7 @@ import { Phone } from "lucide-react";
 const FloatingButtons = () => {
   const [whatsappHovered, setWhatsappHovered] = useState(false);
   const [phoneHovered, setPhoneHovered] = useState(false);
-  const phoneNumber = "966552132619"; // رقم الهاتف السعودي
+  const phoneNumber = "966536986956"; // رقم الهاتف السعودي
   const message = "مرحباً، أريد الاستفسار عن الخدمات";
   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
 

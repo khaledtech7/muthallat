@@ -2,7 +2,7 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Phone, MessageCircle} from "lucide-react";
+import { Phone, MessageCircle, Shield, Clock, Award, TrendingUp } from "lucide-react";
 import { useSEO } from "@/hooks/useSEO";
 import { seoData, generateStructuredData } from "@/utils/seoData";
 
@@ -12,6 +12,7 @@ const CanopiesPage = () => {
     ...seoInfo,
     structuredData: generateStructuredData('canopies', seoInfo.title, seoInfo.description),
   });
+
   const services = [
     {
       title: "مظلات سيارات حديد",
@@ -36,6 +37,47 @@ const CanopiesPage = () => {
     {
       title: "استخراج التصاريح",
       description: "خدمة استخراج تصاريح تركيب المظلات من أمانة منطقة الرياض",
+    },
+  ];
+
+  const detailedServices = [
+    {
+      title: "مظلات سيارات حديد",
+      description: "تصنع هذه المظلات من الحديد عالي الجودة لضمان المتانة وطول العمر، كما تتميز بقدرتها على تحمل الظروف المناخية القاسية. تُستخدم في المنازل والفلل والمواقف التجارية.",
+      image: "/canopies1/2.webp"
+    },
+    {
+      title: "مظلات سيارات متحركة",
+      description: "تتيح المظلات المتحركة سهولة التحكم في الظل وتوفير الحماية عند الحاجة فقط. تتميز بآلية تشغيل سهلة سواء كانت يدوية أو كهربائية.",
+        image: "/canopies1/3.webp"
+    },
+    {
+      title: "مظلات سيارات مودرن",
+      description: "تصميمات عصرية تجمع بين الجمال والعملية، حيث تُستخدم مواد خفيفة مثل الألومنيوم مع أقمشة مقاومة للأشعة فوق البنفسجية، مما يضفي شكلاً أنيقًا وعصريًا.",
+      image: "/canopies1/4.webp"
+    },
+  ];
+
+  const features = [
+    {
+      icon: Award,
+      title: "خبرة طويلة",
+      description: "أكثر من 15 عامًا في مجال تصميم وتركيب المظلات"
+    },
+    {
+      icon: Shield,
+      title: "جودة مضمونة",
+      description: "استخدام مواد عالية الجودة تتناسب مع المناخ السعودي"
+    },
+    {
+      icon: TrendingUp,
+      title: "أسعار تنافسية",
+      description: "أفضل الأسعار في السوق مع ضمان الجودة"
+    },
+    {
+      icon: Clock,
+      title: "التزام بالمواعيد",
+      description: "فريق عمل محترف متخصص في التنفيذ السريع"
     },
   ];
 
@@ -68,76 +110,6 @@ const CanopiesPage = () => {
     { type: "مظلات سيارات داخلية", price: "200 - 400 ريال/م²", description: "تشمل التركيب في الجراجات" },
   ];
 
-  const features = [
-    "حماية كاملة من الشمس والأمطار باستخدام مواد عازلة عالية الجودة",
-    "متانة وثبات في الظروف الجوية المتغيرة مثل الرياح والأمطار الغزيرة",
-    "تصميم عملي يناسب المساحة المتاحة ويتيح سهولة الدخول والخروج",
-    "صيانة منخفضة مع مواد مقاومة للأشعة فوق البنفسجية",
-    "تركيب سريع ومتقن بواسطة فريق متخصص",
-    "أسعار تنافسية مع ضمان الجودة والخدمة",
-  ];
-
-  const installationSteps = [
-    {
-      step: "1",
-      title: "تحديد موقع التركيب وقياس المساحة",
-      description: "اختيار المكان المناسب وإجراء قياسات دقيقة للطول والعرض والارتفاع"
-    },
-    {
-      step: "2",
-      title: "اختيار نوع المظلة والمواد",
-      description: "الاتفاق على التصميم والشكل مع تحديد الألوان والتشطيبات"
-    },
-    {
-      step: "3",
-      title: "تحضير الموقع",
-      description: "تنظيف الموقع وتجهيز الأرضية وحفر قواعد التثبيت"
-    },
-    {
-      step: "4",
-      title: "تركيب الأعمدة والدعامات",
-      description: "تثبيت الأعمدة في القواعد باستخدام البراغي أو اللحام"
-    },
-    {
-      step: "5",
-      title: "تركيب السقف (الغطاء)",
-      description: "تثبيت الغطاء المصنوع من الأقمشة المقاومة أو ساندوتش بانل"
-    },
-    {
-      step: "6",
-      title: "التشطيبات وفحص السلامة",
-      description: "فحص نقاط التثبيت وطلاء الأعمدة واختبار آلية التشغيل"
-    },
-  ];
-
-  const bestCanopyFeatures = [
-    {
-      title: "حماية شاملة",
-      description: "حماية كاملة من الشمس والأمطار باستخدام مواد عازلة عالية الجودة"
-    },
-    {
-      
-      title: "متانة عالية",
-      description: "ثبات في الظروف الجوية المتغيرة مثل الرياح والأمطار الغزيرة"
-    },
-    {
-      title: "تصميم عملي",
-      description: "تصميم يناسب المساحة المتاحة ويتيح سهولة الدخول والخروج"
-    },
-    {
-      title: "صيانة منخفضة",
-      description: "مواد مقاومة تحتاج إلى صيانة قليلة مثل الألومنيوم والأقمشة الخاصة"
-    },
-  ];
-
-  const licenseSteps = [
-    "زيارة موقع أمانة منطقة الرياض الإلكتروني أو الذهاب إلى الفرع المختص",
-    "تقديم طلب تصريح يحتوي على مخطط أو تصميم المظلة مع مواصفات الموقع",
-    "دفع الرسوم المطلوبة حسب نوع المظلة ومساحة التركيب",
-    "انتظار الموافقة، والتي قد تشمل زيارة ميدانية للتأكد من مطابقة الشروط",
-    "البدء في التركيب بعد الحصول على التصريح",
-  ];
-
   const whyChooseUs = [
     "خبرة واسعة في تركيب كافة أنواع مظلات السيارات",
     "استخدام خامات عالية الجودة لضمان متانة المظلات",
@@ -146,363 +118,240 @@ const CanopiesPage = () => {
     "خدمة استخراج التصاريح نيابة عن العملاء",
   ];
 
-  const faqs = [
-    {
-      question: "كم سعر متر مظلة السيارات؟",
-      answer: "سعر المتر المربع يتراوح بين 150 إلى 700 ريال سعودي، حسب نوع المظلة وجودة المواد والتصميم.",
-    },
-    {
-      question: "ما هو أفضل نوع مظلات للسيارات؟",
-      answer: "المظلات المودرن تعتبر الخيار الأمثل لمزيج من المتانة والمظهر العصري، بينما الحديدية للمناطق ذات الظروف القاسية والمتحركة للمرونة في الاستخدام.",
-    },
-    {
-      question: "هل يمكن تركيب مظلة سيارة متحركة في المساحات الصغيرة؟",
-      answer: "نعم، يتم تصميم المظلات المتحركة لتناسب مختلف المساحات بما فيها المساحات الصغيرة.",
-    },
-    {
-      question: "هل مظلات السيارات الحديد مقاومة للصدأ؟",
-      answer: "تُطلى المظلات الحديدية بمواد مقاومة للصدأ لضمان دوام طويل ومقاومة العوامل الجوية.",
-    },
-    {
-      question: "كيف يمكنني طلب تصريح مظلة في الرياض؟",
-      answer: "يمكن زيارة موقع أمانة الرياض أو الاستعانة بشركة متخصصة تقدم خدمة استخراج التصاريح نيابة عنك.",
-    },
-  ];
-
   return (
-    <div className="min-h-screen">
+    <div className="min-h-screen bg-gradient-to-b from-white to-gray-50">
       <Header />
       
       {/* Hero Section */}
-      <section className="relative pt-32 pb-15 bg-gradient-hero">
-        <div className="container mx-auto px-4">
-          <div className="text-center space-y-6 animate-fade-in-up">
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-black text-primary">
-              مظلات سيارات الرياض
+      <section 
+        className="relative pt-32 pb-24 overflow-hidden"
+        style={{
+          backgroundImage: 'url(/canopies1/1.webp)',
+          backgroundSize: 'cover',
+          backgroundPosition: 'center',
+          backgroundAttachment: 'fixed'
+        }}
+      >
+        {/* Overlay */}
+        <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/70 to-black/60"></div>
+        
+        <div className="container mx-auto px-4 relative z-10">
+          <div className="max-w-4xl animate-fade-in-up">
+            <div className="inline-block mb-6 px-6 py-2 bg-white/10 backdrop-blur-md rounded-full border border-white/20">
+              <span className="text-white font-bold text-lg">الرائدون في مجال المظلات</span>
+            </div>
+            
+            <h1 className="text-4xl md:text-6xl lg:text-7xl font-black mb-6 leading-tight text-white drop-shadow-lg">
+              مظلات سيارات
+              <span className="block mt-2" style={{ color: '#d1a347' }}>بالرياض</span>
             </h1>
-            <p className="text-xl md:text-2xl text-black max-w-4xl mx-auto leading-relaxed">
-              أفضل مظلات سيارات متحركة وحديد ومودرن بأسعار تنافسية
+            
+            <p className="text-xl md:text-2xl text-white/90 mb-8 leading-relaxed max-w-2xl">
+              تركيب جميع أنواع مظلات السيارات بجودة عالية وأقل الأسعار - حلول متكاملة لجميع احتياجاتك
             </p>
-            <p className="text-lg md:text-xl text-black max-w-3xl mx-auto">
-              تُعتبر مظلات سيارات الرياض من الحلول الأساسية لحماية السيارات من العوامل الجوية المختلفة مثل الشمس الحارقة، الأمطار، والرياح.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* Image Placeholder */}
-      <div className="container mx-auto px-4 mt-8 md:mt-12 animate-fade-in-up">
-        <Card className="p-0 bg-white hover:shadow-2xl transition-all duration-500 overflow-hidden">
-          <div className="relative w-full aspect-video">
-            <img 
-              src="/canopies/1.webp" 
-              alt="مظلات سيارات متحركة في الرياض" 
-              className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
-            />
-          </div>
-        </Card>
-      </div>
-
-      {/* Services Grid */}
-      <section className="py-16 md:py-20 bg-background">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-12 animate-fade-in-up">
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-black text-primary mb-4">
-              خدمات مظلات السيارات
-            </h2>
-            <div className="h-1 w-24 bg-gradient-accent rounded-full mx-auto"></div>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
-            {services.map((service, index) => (
-              <Card 
-                key={index}
-                className="p-6 hover-lift border-2 hover:border-primary animate-fade-in-up bg-gradient-to-br from-primary via-primary/90 to-primary/80 text-white hover:shadow-2xl transition-all duration-500"
-                style={{ animationDelay: `${index * 0.1}s` }}
-              >
-                <h3 className="text-xl md:text-2xl font-bold text-white mb-3">
-                  {service.title}
-                </h3>
-                <p className="text-white/90 leading-relaxed">
-                  {service.description}
-                </p>
-              </Card>
-            ))}
-          </div>
-
-          {/* Why Choose Us Section */}
-          <Card className="p-8 md:p-12 bg-gradient-to-br from-primary via-primary/90 to-primary/80 text-white mb-16 animate-fade-in-up hover:shadow-2xl transition-all duration-500">
-            <h2 className="text-3xl md:text-4xl font-black text-white mb-6 text-center">
-              لماذا تختار شركتنا لتركيب مظلات السيارات؟
-            </h2>
-            <ul className="space-y-4 max-w-2xl mx-auto">
-              {whyChooseUs.map((reason, index) => (
-                <li key={index} className="flex items-start gap-3">
-                  <span className="text-base md:text-lg text-white">{reason}</span>
-                </li>
-              ))}
-            </ul>
-          </Card>
-        </div>
-      </section>
-
-      {/* Canopy Types Section */}
-      <section className="py-16 md:py-20 bg-muted/30">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-12 animate-fade-in-up">
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-black text-primary mb-4">
-              أنواع مظلات سيارات بالرياض
-            </h2>
-            <div className="h-1 w-24 bg-gradient-accent rounded-full mx-auto"></div>
-          </div>
-
-          <div className="space-y-6 md:space-y-8">
-            {canopyTypes.map((type, index) => (
-              <Card 
-                key={index}
-                className="p-6 md:p-8 hover-lift animate-fade-in-up bg-gradient-to-br from-primary via-primary/90 to-primary/80 text-white hover:shadow-2xl transition-all duration-500"
-                style={{ animationDelay: `${index * 0.1}s` }}
-              >
-                <div className="flex flex-col lg:flex-row gap-6">
-                  <div className="flex-1">
-                    <h3 className="text-2xl md:text-3xl font-bold text-white mb-4">
-                      {type.title}
-                    </h3>
-                    <p className="text-base md:text-lg text-white/90 leading-relaxed mb-4">
-                      {type.description}
-                    </p>
-                    <div className="flex flex-wrap gap-2 mb-4">
-                      {type.features.map((feature, featureIndex) => (
-                        <span key={featureIndex} className="bg-accent/20 text-accent px-3 py-1 rounded-full text-sm font-medium">
-                          {feature}
-                        </span>
-                      ))}
-                    </div>
-                  </div>
-                  <div className="bg-accent text-white px-6 py-4 rounded-lg text-xl font-bold min-w-[180px] text-center h-fit">
-                    {type.price}
-                  </div>
-                </div>
-              </Card>
-            ))}
-          </div>
-
-          {/* Image Placeholder */}
-          <div className="mt-12 animate-fade-in-up">
-            <Card className="p-0 bg-white hover:shadow-2xl transition-all duration-500 overflow-hidden">
-              <div className="relative w-full aspect-video">
-                <img 
-                  src="/canopies/2.webp" 
-                  alt="تفصيل مظلات سيارات 2025" 
-                  className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
-                />
-              </div>
-            </Card>
-          </div>
-        </div>
-      </section>
-
-      {/* Price Table */}
-      <section className="py-16 md:py-20 bg-background">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-12 animate-fade-in-up">
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-black text-primary mb-4">
-              أسعار مظلات سيارات في الرياض
-            </h2>
-            <div className="h-1 w-24 bg-gradient-accent rounded-full mx-auto"></div>
-          </div>
-
-          <div className="overflow-x-auto animate-fade-in-up mb-12">
-            <Card className="p-6 md:p-8 bg-gradient-to-br from-primary via-primary/90 to-primary/80 text-white hover:shadow-2xl transition-all duration-500">
-              <div className="min-w-full">
-                <table className="w-full text-right">
-                  <thead>
-                    <tr className="border-b-2 border-white/30">
-                      <th className="py-4 px-4 text-lg md:text-xl font-bold text-white">نوع المظلة</th>
-                      <th className="py-4 px-4 text-lg md:text-xl font-bold text-white">السعر التقريبي</th>
-                      <th className="py-4 px-4 text-lg md:text-xl font-bold text-white">ملاحظات</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {priceTable.map((item, index) => (
-                      <tr key={index} className="border-b border-white/20 hover:bg-white/10 transition-colors">
-                        <td className="py-4 px-4 font-bold text-white">{item.type}</td>
-                        <td className="py-4 px-4 text-accent font-semibold">{item.price}</td>
-                        <td className="py-4 px-4 text-white/90">{item.description}</td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-            </Card>
-          </div>
-
-          {/* Features Section */}
-          <Card className="p-8 md:p-12 bg-gradient-to-br from-primary via-primary/90 to-primary/80 text-white animate-fade-in-up hover:shadow-2xl transition-all duration-500">
-            <h3 className="text-2xl md:text-3xl font-bold text-white mb-6 text-center">مميزات مظلات السيارات</h3>
-            <ul className="space-y-4">
-              {features.map((feature, index) => (
-                <li key={index} className="flex items-start gap-3">
-                  <span className="text-base md:text-lg text-white">{feature}</span>
-                </li>
-              ))}
-            </ul>
-          </Card>
-        </div>
-      </section>
-
-      {/* Best Canopy Features */}
-      <section className="py-16 md:py-20 bg-muted/30">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-12 animate-fade-in-up">
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-black text-primary mb-4">
-              مواصفات أفضل مظلات مواقف السيارات
-            </h2>
-            <div className="h-1 w-24 bg-gradient-accent rounded-full mx-auto"></div>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {bestCanopyFeatures.map((feature, index) => (
-              <Card 
-                key={index}
-                className="p-6 hover-lift animate-fade-in-up bg-gradient-to-br from-primary via-primary/90 to-primary/80 text-white hover:shadow-2xl transition-all duration-500"
-                style={{ animationDelay: `${index * 0.1}s` }}
-              >
-                <div className="flex items-start gap-4">
-                  <div>
-                    <h3 className="text-xl font-bold text-white mb-2">
-                      {feature.title}
-                    </h3>
-                    <p className="text-white/90">
-                      {feature.description}
-                    </p>
-                  </div>
-                </div>
-              </Card>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Installation Steps */}
-      <section className="py-16 md:py-20 bg-background">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-12 animate-fade-in-up">
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-black text-primary mb-4">
-              خطوات تركيب مظلات السيارات
-            </h2>
-            <div className="h-1 w-24 bg-gradient-accent rounded-full mx-auto"></div>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {installationSteps.map((step, index) => (
-              <Card 
-                key={index}
-                className="p-6 hover-lift animate-fade-in-up bg-gradient-to-br from-primary via-primary/90 to-primary/80 text-white hover:shadow-2xl transition-all duration-500"
-                style={{ animationDelay: `${index * 0.1}s` }}
-              >
-                <div className="text-center">
-                  <div className="w-12 h-12 bg-accent rounded-full flex items-center justify-center text-white font-bold text-xl mb-4 mx-auto">
-                    {step.step}
-                  </div>
-                  <h3 className="text-xl font-bold text-white mb-3">
-                    {step.title}
-                  </h3>
-                  <p className="text-white/90">
-                    {step.description}
-                  </p>
-                </div>
-              </Card>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* License Steps */}
-      <section className="py-16 md:py-20 bg-muted/30">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-12 animate-fade-in-up">
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-black text-primary mb-4">
-              خطوات طلب تصريح المظلة
-            </h2>
-            <div className="h-1 w-24 bg-gradient-accent rounded-full mx-auto"></div>
-          </div>
-
-          <Card className="p-8 md:p-12 bg-gradient-to-br from-primary via-primary/90 to-primary/80 text-white animate-fade-in-up hover:shadow-2xl transition-all duration-500">
-            <ul className="space-y-4">
-              {licenseSteps.map((step, index) => (
-                <li key={index} className="flex items-start gap-3">
-                  <span className="text-base md:text-lg text-white">{step}</span>
-                </li>
-              ))}
-            </ul>
-          </Card>
-        </div>
-      </section>
-
-      {/* FAQs */}
-      <section className="py-16 md:py-20 bg-background">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-12 animate-fade-in-up">
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-black text-primary mb-4">
-              أسئلة شائعة حول مظلات السيارات
-            </h2>
-            <div className="h-1 w-24 bg-gradient-accent rounded-full mx-auto"></div>
-          </div>
-
-          <div className="max-w-3xl mx-auto space-y-6">
-            {faqs.map((faq, index) => (
-              <Card 
-                key={index}
-                className="p-6 md:p-8 hover-lift animate-fade-in-up bg-gradient-to-br from-primary via-primary/90 to-primary/80 text-white hover:shadow-2xl transition-all duration-500"
-                style={{ animationDelay: `${index * 0.1}s` }}
-              >
-                <h3 className="text-xl md:text-2xl font-bold text-white mb-3">
-                  {faq.question}
-                </h3>
-                <p className="text-base md:text-lg text-white/90 leading-relaxed">
-                  {faq.answer}
-                </p>
-              </Card>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Conclusion */}
-      <section className="py-16 md:py-20 bg-muted/30">
-        <div className="container mx-auto px-4">
-          <Card className="p-8 md:p-12 max-w-4xl mx-auto animate-fade-in-up bg-gradient-to-br from-primary via-primary/90 to-primary/80 text-white hover:shadow-2xl transition-all duration-500">
-            <h2 className="text-3xl md:text-4xl font-black text-white mb-6 text-center">
-              خاتمة
-            </h2>
-            <p className="text-base md:text-lg text-white/90 leading-relaxed mb-8">
-              توفر مظلات سيارات الرياض حماية فعالة وجمالية للسيارات، سواء كنت تبحث عن مظلات سيارات متحركة أو حديد أو مودرن، فإن خدماتنا تضمن لك الجودة والاحترافية في التركيب بأسعار تنافسية. لا تتردد في التواصل معنا للحصول على استشارة مجانية وعرض سعر مخصص يناسب احتياجاتك.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center pt-4">
+            
+            <div className="flex flex-col sm:flex-row gap-4">
               <Button 
                 size="lg" 
-                className="text-lg px-8 py-6 gap-2 font-bold bg-blue-600 hover:bg-blue-700 text-white border-0 shadow-lg hover:shadow-xl transition-all duration-300"
+                className="text-lg px-8 py-6 gap-3 font-bold shadow-2xl hover:scale-105 transition-all duration-300 border-2"
+                style={{ backgroundColor: '#d1a347', borderColor: '#d1a347', color: '#fff' }}
                 asChild
               >
-                <a href="tel:0552132619">
-                  <Phone className="w-5 h-5" />
-                  اتصل الآن
+                <a href="https://wa.me/966536986956" target="_blank" rel="noopener noreferrer">
+                  <MessageCircle className="w-6 h-6" />
+                  تواصل عبر واتساب
                 </a>
               </Button>
               
               <Button 
                 size="lg" 
-                className="text-lg px-8 py-6 gap-2 font-bold bg-[#25D366] hover:bg-[#128C7E] text-white border-0 shadow-lg hover:shadow-xl transition-all duration-300"
+                variant="outline"
+                className="text-lg px-8 py-6 gap-3 font-bold bg-white/10 backdrop-blur-md border-2 border-white text-white hover:bg-white hover:text-black shadow-2xl transition-all duration-300"
                 asChild
               >
-                <a href="https://wa.me/966552132619" target="_blank" rel="noopener noreferrer">
-                  <MessageCircle className="w-5 h-5" />
-                  واتس آب
+                <a href="tel:0536986956">
+                  <Phone className="w-6 h-6" />
+                  اتصل الآن
                 </a>
               </Button>
             </div>
-          </Card>
+          </div>
+        </div>
+        
+        {/* Decorative Elements */}
+        <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-white to-transparent"></div>
+      </section>
+
+      {/* Features Section */}
+      <section className="py-20 bg-gray-50">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-16 animate-fade-in-up">
+            <h2 className="text-4xl md:text-5xl font-black mb-4" style={{ color: '#d1a347' }}>
+              لماذا نحن الخيار الأفضل؟
+            </h2>
+            <div className="h-1 w-24 mx-auto rounded-full" style={{ backgroundColor: '#d1a347' }}></div>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {features.map((feature, index) => {
+              const Icon = feature.icon;
+              return (
+                <Card 
+                  key={index}
+                  className="p-8 text-center hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 border-2 hover:border-[#d1a347] animate-fade-in-up bg-white"
+                  style={{ animationDelay: `${index * 0.1}s` }}
+                >
+                  <div className="w-16 h-16 mx-auto mb-4 rounded-full flex items-center justify-center" style={{ backgroundColor: 'rgba(209, 163, 71, 0.1)' }}>
+                    <Icon className="w-8 h-8" style={{ color: '#d1a347' }} />
+                  </div>
+                  <h3 className="text-xl font-bold mb-3" style={{ color: '#d1a347' }}>
+                    {feature.title}
+                  </h3>
+                  <p className="text-gray-600 leading-relaxed">
+                    {feature.description}
+                  </p>
+                </Card>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* Services Grid */}
+      <section className="py-20 bg-white">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-16 animate-fade-in-up">
+            <h2 className="text-4xl md:text-5xl font-black mb-4" style={{ color: '#d1a347' }}>
+              خدماتنا المتخصصة
+            </h2>
+            <p className="text-xl text-gray-600 max-w-2xl mx-auto">
+              نقدم حلولًا متكاملة لجميع أنواع مظلات السيارات
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {services.map((service, index) => {
+              return (
+                <Card 
+                  key={index}
+                  className="group p-8 hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 border-2 hover:border-[#d1a347] animate-fade-in-up overflow-hidden relative bg-white"
+                  style={{ animationDelay: `${index * 0.1}s` }}
+                >
+                  <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-[#d1a347]/10 to-transparent rounded-bl-full opacity-50 group-hover:opacity-100 transition-opacity"></div>
+                  
+                  <div className="relative">
+                    <h3 className="text-2xl font-bold mb-3" style={{ color: '#d1a347' }}>
+                      {service.title}
+                    </h3>
+                    
+                    <p className="text-gray-600 leading-relaxed">
+                      {service.description}
+                    </p>
+                  </div>
+                </Card>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* Detailed Services */}
+      <section className="py-20 bg-gray-50">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-16 animate-fade-in-up">
+            <h2 className="text-4xl md:text-5xl font-black mb-4" style={{ color: '#d1a347' }}>
+              تفاصيل خدماتنا
+            </h2>
+            <div className="h-1 w-24 mx-auto rounded-full" style={{ backgroundColor: '#d1a347' }}></div>
+          </div>
+
+          <div className="space-y-8">
+            {detailedServices.map((service, index) => (
+              <Card 
+                key={index}
+                className="overflow-hidden hover:shadow-2xl transition-all duration-500 animate-fade-in-up border-2 hover:border-[#d1a347] bg-white"
+                style={{ animationDelay: `${index * 0.1}s` }}
+              >
+                <div className="flex flex-col md:flex-row">
+                  <div className="md:w-1/2 relative overflow-hidden group">
+                    <img 
+                      src={service.image}
+                      alt={service.title}
+                      className="w-full h-64 md:h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                    <div className="absolute bottom-4 right-4 bg-white/90 backdrop-blur-sm px-4 py-2 rounded-full">
+                      <span className="font-bold" style={{ color: '#d1a347' }}>{index + 1}</span>
+                    </div>
+                  </div>
+                  
+                  <div className="md:w-1/2 p-8 md:p-12">
+                    <h3 className="text-3xl font-bold mb-4" style={{ color: '#d1a347' }}>
+                      {service.title}
+                    </h3>
+                    <p className="text-lg text-gray-700 leading-relaxed">
+                      {service.description}
+                    </p>
+                  </div>
+                </div>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Why Choose Us Section */}
+
+
+      {/* Price Table Section */}
+   
+
+      {/* CTA Section */}
+      <section 
+        className="py-24 relative overflow-hidden"
+        style={{
+          backgroundImage: 'url(/canopies1/1.webp)',
+          backgroundSize: 'cover',
+          backgroundPosition: 'center',
+          backgroundAttachment: 'fixed'
+        }}
+      >
+        <div className="absolute inset-0 bg-gradient-to-r from-black/90 via-black/80 to-black/70"></div>
+        
+        <div className="container mx-auto px-4 relative z-10">
+          <div className="max-w-4xl mx-auto text-center animate-fade-in-up">
+            <h2 className="text-4xl md:text-5xl font-black text-white mb-6">
+              جاهزون لتركيب مظلتك؟
+            </h2>
+            <p className="text-xl text-white/90 mb-8 leading-relaxed">
+              تواصل معنا الآن للحصول على استشارة مجانية وعرض سعر مناسب يلبي احتياجاتك
+            </p>
+            
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <Button 
+                size="lg" 
+                className="text-lg px-10 py-7 gap-3 font-bold shadow-2xl hover:scale-105 transition-all duration-300"
+                style={{ backgroundColor: '#d1a347', color: '#fff' }}
+                asChild
+              >
+                <a href="https://wa.me/966536986956" target="_blank" rel="noopener noreferrer">
+                  <MessageCircle className="w-6 h-6" />
+                  تواصل عبر واتساب
+                </a>
+              </Button>
+              
+              <Button 
+                size="lg" 
+                className="text-lg px-10 py-7 gap-3 font-bold bg-white text-black hover:bg-gray-100 shadow-2xl transition-all duration-300"
+                asChild
+              >
+                <a href="tel:0536986956">
+                  <Phone className="w-6 h-6" />
+                  0536986956
+                </a>
+              </Button>
+            </div>
+          </div>
         </div>
       </section>
 

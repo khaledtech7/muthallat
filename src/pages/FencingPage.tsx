@@ -44,17 +44,17 @@ const FencingPage = () => {
     {
       title: "تحويش الشينكو",
       description: "يُعد من أكثر المواد استخدامًا في تسوير الأراضي في الرياض. متين وقوي ضد العوامل المناخية ويوفر تغطية بصرية كاملة. مناسب للمشاريع الكبيرة أو المناطق الخاصة التي تتطلب حماية إضافية.",
-      image: "/fencing/1.webp"
+      image: "/fencing1/2.webp"
     },
     {
       title: "الشبك الحديدي",
       description: "يُفضل غالبًا للمزارع أو الأراضي الواسعة. يمنح رؤية مفتوحة لما بداخل الأرض ومقاوم للصدأ عند طلائه جيدًا. يمكن تعديله بسهولة في المستقبل وهو مثالي للمزارع والحظائر.",
-      image: "/fencing/2.webp"
+      image: "/fencing1/3.webp"
     },
     {
       title: "تحويش الخشب",
       description: "مناسب للأراضي السكنية والمناطق التي تهتم بالمظهر الجمالي. يُضفي لمسة جمالية رائعة ويفضل استخدامه مع دهانات عازلة للحرارة والرطوبة لضمان الديمومة.",
-      image: "/fencing/1.webp"
+      image: "/fencing1/4.webp"
     },
   ];
 
@@ -89,7 +89,7 @@ const FencingPage = () => {
       <section 
         className="relative pt-32 pb-24 overflow-hidden"
         style={{
-          backgroundImage: 'url(/fencing/1.webp)',
+          backgroundImage: 'url(/fencing1/1.webp)',
           backgroundSize: 'cover',
           backgroundPosition: 'center',
           backgroundAttachment: 'fixed'
@@ -119,7 +119,7 @@ const FencingPage = () => {
                 style={{ backgroundColor: '#d1a347', borderColor: '#d1a347', color: '#fff' }}
                 asChild
               >
-                <a href="https://wa.me/966552132619" target="_blank" rel="noopener noreferrer">
+                <a href="https://wa.me/966536986956" target="_blank" rel="noopener noreferrer">
                   <MessageCircle className="w-6 h-6" />
                   تواصل عبر واتساب
                 </a>
@@ -131,7 +131,7 @@ const FencingPage = () => {
                 className="text-lg px-8 py-6 gap-3 font-bold bg-white/10 backdrop-blur-md border-2 border-white text-white hover:bg-white hover:text-black shadow-2xl transition-all duration-300"
                 asChild
               >
-                <a href="tel:0552132619">
+                <a href="tel:0536986956">
                   <Phone className="w-6 h-6" />
                   اتصل الآن
                 </a>
@@ -263,7 +263,7 @@ const FencingPage = () => {
       <section 
         className="py-24 relative overflow-hidden"
         style={{
-          backgroundImage: 'url(/fencing/2.webp)',
+          backgroundImage: 'url(/fencing1/1.webp)',
           backgroundSize: 'cover',
           backgroundPosition: 'center',
           backgroundAttachment: 'fixed'
@@ -287,7 +287,7 @@ const FencingPage = () => {
                 style={{ backgroundColor: '#d1a347', color: '#fff' }}
                 asChild
               >
-                <a href="https://wa.me/966552132619" target="_blank" rel="noopener noreferrer">
+                <a href="https://wa.me/966536986956" target="_blank" rel="noopener noreferrer">
                   <MessageCircle className="w-6 h-6" />
                   تواصل عبر واتساب
                 </a>
@@ -298,9 +298,9 @@ const FencingPage = () => {
                 className="text-lg px-10 py-7 gap-3 font-bold bg-white text-black hover:bg-gray-100 shadow-2xl transition-all duration-300"
                 asChild
               >
-                <a href="tel:0552132619">
+                <a href="tel:0536986956">
                   <Phone className="w-6 h-6" />
-                  0552132619
+                  0536986956
                 </a>
               </Button>
             </div>

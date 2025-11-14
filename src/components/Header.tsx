@@ -8,9 +8,9 @@ export const Header = () => {
 
   // تعريف الروابط كمتغيرات
   const contactLinks = {
-    phone: "tel:0552132619",
-    whatsapp: "https://wa.me/966552132619",
-    instagram: "https://www.instagram.com/lnjz796?igsh=dG9ueHRqbnM4djJt"
+    phone: "tel:0536986956",
+    whatsapp: "https://wa.me/966536986956",
+    instagram: "https://www.instagram.com/mdltswtr634?utm_source=qr&igsh=a3c1MXhtMWZzNGgz"
   };
 
   return (
@@ -20,33 +20,33 @@ export const Header = () => {
 
           {/* الشعار + رقم الهاتف */}
           <div className="flex items-center gap-3 sm:gap-5">
-            {/* الشعار */}
-            <Link to="/" className="flex items-center gap-2">
-              <img 
-                src="/icon/icon.webp"
-                alt="شعار الموقع - مقاول هناجر الرياض"
-                loading="eager"
-                decoding="async"
-                fetchPriority="high"
-                width="56"
-                height="56"
-                className="w-12 h-12 sm:w-14 sm:h-14 object-contain"
-              />
-            </Link>
+  {/* الشعار */}
+  <Link to="/" className="flex items-center gap-2">
+    <img 
+      src="/icon1/icon.webp"
+      alt="شعار الموقع - مقاول هناجر الرياض"
+      loading="eager"
+      decoding="async"
+      fetchPriority="high"
+      width="80"
+      height="80"
+      className="w-20 h-20 sm:w-22 sm:h-22 md:w-24 md:h-24 lg:w-28 lg:h-28 object-contain"
+    />
+  </Link>
 
-            {/* رقم الهاتف */}
-            <a 
-              href={contactLinks.phone}
-              className="flex items-center gap-1 sm:gap-2 text-primary hover:text-primary/80 transition-colors group"
-            >
-              <span className="font-amiri font-bold text-base sm:text-lg md:text-xl tracking-wide">
-                0552132619
-              </span>
-              <div className="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center group-hover:bg-primary/20 transition-colors">
-                <Phone className="w-4 h-4 sm:w-5 sm:h-5 text-primary" />
-              </div>
-            </a>
-          </div>
+  {/* رقم الهاتف */}
+  <a 
+    href={contactLinks.phone}
+    className="flex items-center gap-1 sm:gap-2 text-primary hover:text-primary/80 transition-colors group"
+  >
+    <span className="font-amiri font-bold text-base sm:text-lg md:text-xl tracking-wide">
+      0536986956
+    </span>
+    <div className="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center group-hover:bg-primary/20 transition-colors">
+      <Phone className="w-4 h-4 sm:w-5 sm:h-5 text-primary" />
+    </div>
+  </a>
+</div>
 
           {/* ✅ روابط القائمة */}
           <nav className="hidden lg:flex items-center gap-6 font-amiri font-bold text-[16px]">
@@ -56,7 +56,7 @@ export const Header = () => {
             <Link to="/shutters-detail" className="text-foreground hover:text-primary transition-colors">سواتر</Link>
             <Link to="/sandwich-panel-detail" className="text-foreground hover:text-primary transition-colors">ساندوتش بانل</Link>
             <Link to="/fencing-detail" className="text-foreground hover:text-primary transition-colors">تحويش أراضي</Link>
-            <Link to="/LaserShutters-detail" className="text-foreground hover:text-primary transition-colors">ساتر ليزر</Link>
+            <Link to="/LaserShutters-detail" className="text-foreground hover:text-primary transition-colors">برجولات وجلسات خشبية  </Link>
 
           </nav>
 
@@ -103,7 +103,7 @@ export const Header = () => {
               <Link to="/shutters-detail" onClick={() => setIsOpen(false)} className="text-foreground hover:text-primary transition-colors py-2">سواتر</Link>
               <Link to="/sandwich-panel-detail" onClick={() => setIsOpen(false)} className="text-foreground hover:text-primary transition-colors py-2">ساندوتش بانل</Link>
               <Link to="/fencing-detail" onClick={() => setIsOpen(false)} className="text-foreground hover:text-primary transition-colors py-2">تحويش أراضي</Link>
-              <Link to="/LaserShutters-detail" onClick={() => setIsOpen(false)} className="text-foreground hover:text-primary transition-colors py-2">ساتر ليزر</Link>
+              <Link to="/LaserShutters-detail" onClick={() => setIsOpen(false)} className="text-foreground hover:text-primary transition-colors py-2"> برجولات وجلسات خشبية</Link>
 
               {/* زر طلب الآن في القائمة الجوالية */}
               <div className="pt-2 border-t border-border mt-2">

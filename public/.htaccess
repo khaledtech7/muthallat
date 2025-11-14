@@ -95,8 +95,9 @@ DirectoryIndex index.html
   RewriteRule ^ - [L]
   
   # Check if request is for an asset directory
-  RewriteCond %{REQUEST_URI} ^/(assets|icon|canopies|cladding|DetailedServices|doors|fencing|Gallery|LaserShutters|projects|SandwichPanel|services|shutters|WarehousesDetail)/ [NC]
+  RewriteCond %{REQUEST_URI} ^/(assets|icon1|canopies1|cladding1|DetailedServices1|doors1|fencing1|Gallery1|LaserShutters1|projects1|SandwichPanel1|services1|shutters1|WarehousesDetail1)/ [NC]
   RewriteRule ^ - [L]
+  
   
   # Handle React Router - redirect all non-file, non-directory requests to index.html
   # This ensures all routes work correctly when accessed directly via URL

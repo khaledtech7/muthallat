@@ -15,14 +15,14 @@ import { Button } from "./ui/button";
 import servicesBg from "@/assets/services-bg.jpg";
 
 const services = [
-  { title: "ابواب بديل الخشب", image: "/services/1.webp" },
-  { title: "تحويش اراضي", image: "/services/2.webp" },
-  { title: "تكسيات بديل الخشب", image: "/services/3.webp" },
-  { title: "ساندوتش بانل", image: "/services/5.webp" },
-  { title: "سواتر", image: "/services/6.webp" },
-  { title: "مظلات", image: "/services/7.webp" },
-  { title: "هناجر ومستودعات", image: "/services/8.webp" },
-  { title: "ساتر ليزار", image: "/services/9.webp" },
+  { title: "ابواب بديل الخشب", image: "/services1/1.webp" },
+  { title: "تحويش اراضي", image: "/services1/2.webp" },
+  { title: "تكسيات بديل الخشب", image: "/services1/3.webp" },
+  { title: "ساندوتش بانل", image: "/services1/4.webp" },
+  { title: "سواتر", image: "/services1/5.webp" },
+  { title: "مظلات", image: "/services1/6.webp" },
+  { title: "هناجر ومستودعات", image: "/services1/7.webp" },
+  { title: "برجولات وجلسات خشبية", image: "/services1/8.webp" },
 ];
 
 export const Services = () => {
@@ -85,15 +85,15 @@ export const Services = () => {
             ماذا نقدم
           </h2>
           <p
-            className="text-base sm:text-lg md:text-xl max-w-3xl mx-auto leading-relaxed"
-            style={{ animationDelay: "0.2s", color: '#d1a347' }}
-          >
-            نقدم حلولًا متكاملة في مجال{" "}
-            <strong className="font-semibold" style={{ color: '#d1a347' }}>
-              الهناجر والمستودعات – مظلات – سواتر ليزر – بديل الخشب – تكسيات – ساندوتش بانل والمقاولات العامة
-            </strong>{" "}
-            بأعلى معايير الجودة، سرعة الإنجاز، وتكلفة تنافسية تضمن رضا عملائنا.
-          </p>
+  className="text-base sm:text-lg md:text-xl max-w-3xl mx-auto leading-relaxed"
+  style={{ animationDelay: "0.2s", color: '#d1a347' }}
+>
+  نقدم حلولًا متكاملة في مجال{" "}
+  <strong className="font-semibold" style={{ color: '#000000' }}>
+    الهناجر والمستودعات – مظلات – سواتر – بديل الخشب – تكسيات – ساندوتش بانل وبرجولات وجلسات خشبية والمقاولات العامة
+  </strong>{" "}
+  بأعلى معايير الجودة، سرعة الإنجاز، وتكلفة تنافسية تضمن رضا عملائنا.
+</p>
         </div>
 
         <div className="max-w-6xl mx-auto relative">

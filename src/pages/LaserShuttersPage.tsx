@@ -2,7 +2,7 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Phone, MessageCircle, CheckCircle2 } from "lucide-react";
+import { Phone, MessageCircle, Shield, Clock, Award, TrendingUp, CheckCircle2 } from "lucide-react";
 import { useSEO } from "@/hooks/useSEO";
 import { seoData, generateStructuredData } from "@/utils/seoData";
 
@@ -12,6 +12,7 @@ const LaserShuttersPage = () => {
     ...seoInfo,
     structuredData: generateStructuredData('laserShutters', seoInfo.title, seoInfo.description),
   });
+
   const services = [
     {
       title: "ساتر ليزر حديد",
@@ -42,55 +43,42 @@ const LaserShuttersPage = () => {
   const detailedServices = [
     {
       title: "ساتر ليزر حديد",
-      description: "نوفر سواتر ليزر حديدية مصنوعة بدقة عالية باستخدام تقنية القص بالليزر، مما يضمن تصاميم فنية مميزة مع متانة استثنائية تتحمل الظروف الجوية المختلفة.",
+      description: "نوفر سواتر ليزر حديدية مصنوعة بدقة عالية باستخدام تقنية القص بالليزر، مما يضمن تصاميم فنية مميزة مع متانة استثنائية تتحمل الظروف الجوية المختلفة. تُستخدم للأسوار الخارجية والواجهات التجارية.",
+      image: "/LaserShutters1/2.webp"
     },
     {
       title: "ساتر ليزر ألمنيوم",
-      description: "سواتر الألمنيوم خفيفة الوزن وتتميز بمقاومة عالية للصدأ، مما يجعلها مثالية للمباني الحديثة والواجهات المعاصرة التي تتطلب أناقة وديمومة.",
-    },
-    {
-      title: "ساتر ليزر جداري",
-      description: "نصمم سواتر جدارية تلائم الأسوار والجدران لتعزيز الخصوصية مع الحفاظ على التهوية والإضاءة الطبيعية، بإمكانيات تخصيص لا محدودة.",
-    },
-    {
-      title: "ساتر ليزر خارجي",
-      description: "سواتر خارجية مصممة خصيصًا للفلل والاستراحات، توفر حماية متكاملة مع إضافة لمسة جمالية فاخرة للواجهات الخارجية.",
+      description: "سواتر الألمنيوم خفيفة الوزن وتتميز بمقاومة عالية للصدأ، مما يجعلها مثالية للمباني الحديثة والواجهات المعاصرة التي تتطلب أناقة وديمومة مع الحفاظ على المظهر العصري.",
+      image: "/LaserShutters1/1.webp"
     },
     {
       title: "ساتر ليزر زخرفي",
-      description: "نقدم تصاميم زخرفية فنية مخصصة تنقل الواجهات إلى مستوى جديد من الفخامة والتميز، باستخدام تقنيات القص الدقيق بالليزر.",
-    },
-    {
-      title: "ساتر ليزر مودرن",
-      description: "تصاميم عصرية تتماشى مع أحدث الاتجاهات في العمارة والديكور، تجمع بين الجمال والوظيفية في تناغم مثالي.",
+      description: "نقدم تصاميم زخرفية فنية مخصصة تنقل الواجهات إلى مستوى جديد من الفخامة والتميز، باستخدام تقنيات القص الدقيق بالليزر لإنشاء أنماط فريدة تعكس الذوق الرفيع.",
+      image: "/LaserShutters1/2.webp"
     },
   ];
 
   const features = [
     {
-      title: "تصاميم حديثة وفنية",
-      description: "نقدم تصاميم عصرية تضيف لمسة فخمة للمكان وتتناسب مع مختلف الأذواق"
+      icon: Award,
+      title: "خبرة طويلة",
+      description: "أكثر من 15 عامًا في مجال تصميم وتركيب سواتر الليزر"
     },
     {
-      title: "خصوصية عالية",
-      description: "تحقيق الخصوصية المطلوبة دون التأثير على التهوية أو الإضاءة الطبيعية"
+      icon: Shield,
+      title: "جودة مضمونة",
+      description: "استخدام مواد عالية الجودة تتناسب مع المناخ السعودي"
     },
     {
-      title: "متانة وجودة عالية",
-      description: "مواد مقاومة للعوامل الجوية تضمن عمرًا افتراضيًا طويلاً"
+      icon: TrendingUp,
+      title: "أسعار تنافسية",
+      description: "أفضل الأسعار في السوق مع ضمان الجودة"
     },
     {
-      title: "إمكانية التخصيص",
-      description: "تصميمات مخصصة حسب الطلب من حيث الشكل واللون والحجم"
+      icon: Clock,
+      title: "التزام بالمواعيد",
+      description: "فريق عمل محترف متخصص في التنفيذ السريع"
     },
-    {
-      title: "تنفيذ سريع ودقيق",
-      description: "فريق متخصص يستخدم أحدث تقنيات القص بالليزر لضمان الدقة"
-    },
-    {
-      title: "دمج مع الإنارة",
-      description: "إمكانية دمج السواتر مع أنظمة الإضاءة الجانبية لإضفاء لمسة سحرية"
-    }
   ];
 
   const installationSteps = [
@@ -121,6 +109,15 @@ const LaserShuttersPage = () => {
     }
   ];
 
+  const whyChooseUs = [
+    "خبرة طويلة في تركيب كافة أنواع سواتر الليزر",
+    "استخدام خامات عالية الجودة بتقنيات حديثة",
+    "تنفيذ دقيق وتصاميم فنية عصرية",
+    "أسعار تنافسية مع ضمان على العمل",
+    "سرعة في الإنجاز والتزام بالمواعيد",
+    "فريق عمل محترف متخصص في التنفيذ والالتزام بالمواعيد"
+  ];
+
   const faqs = [
     {
       question: "هل سواتر الليزر مقاومة للصدأ؟",
@@ -145,252 +142,240 @@ const LaserShuttersPage = () => {
   ];
 
   return (
-    <div className="min-h-screen">
+    <div className="min-h-screen bg-gradient-to-b from-white to-gray-50">
       <Header />
       
       {/* Hero Section */}
-      <section className="relative pt-32 pb-15 bg-gradient-hero">
-        <div className="container mx-auto px-4">
-          <div className="text-center space-y-6 animate-fade-in-up">
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-black text-primary">
-              ساتر ليزر الرياض
+      <section 
+        className="relative pt-32 pb-24 overflow-hidden"
+        style={{
+          backgroundImage: 'url(/LaserShutters1/1.webp)',
+          backgroundSize: 'cover',
+          backgroundPosition: 'center',
+          backgroundAttachment: 'fixed'
+        }}
+      >
+        {/* Overlay */}
+        <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/70 to-black/60"></div>
+        
+        <div className="container mx-auto px-4 relative z-10">
+          <div className="max-w-4xl animate-fade-in-up">
+            <div className="inline-block mb-6 px-6 py-2 bg-white/10 backdrop-blur-md rounded-full border border-white/20">
+              <span className="text-white font-bold text-lg">الرائدون في مجال سواتر الليزر</span>
+            </div>
+            
+            <h1 className="text-4xl md:text-6xl lg:text-7xl font-black mb-6 leading-tight text-white drop-shadow-lg">
+              سواتر ليزر
+              <span className="block mt-2" style={{ color: '#d1a347' }}>بالرياض</span>
             </h1>
-            <p className="text-xl md:text-2xl text-black max-w-4xl mx-auto leading-relaxed">
-              أفضل أنواع سواتر الليزر الحديثة والعصرية لحماية الخصوصية وإضافة لمسة فخمة للمباني
+            
+            <p className="text-xl md:text-2xl text-white/90 mb-8 leading-relaxed max-w-2xl">
+              تركيب جميع أنواع سواتر الليزر بجودة عالية وأقل الأسعار - حلول متكاملة تجمع بين الجمال والخصوصية والمتانة
             </p>
-            <p className="text-lg md:text-xl text-black max-w-3xl mx-auto">
-              تُعد <strong>سواتر الليزر في الرياض</strong> من أحدث وأجمل الحلول العصرية لتغطية الأسوار والمباني والفيلات، حيث تجمع بين <strong>الجمال والخصوصية</strong> والتصميم الحديث باستخدام تقنيات قص الليزر الدقيقة.
-            </p>
+            
+            <div className="flex flex-col sm:flex-row gap-4">
+              <Button 
+                size="lg" 
+                className="text-lg px-8 py-6 gap-3 font-bold shadow-2xl hover:scale-105 transition-all duration-300 border-2"
+                style={{ backgroundColor: '#d1a347', borderColor: '#d1a347', color: '#fff' }}
+                asChild
+              >
+                <a href="https://wa.me/966536986956" target="_blank" rel="noopener noreferrer">
+                  <MessageCircle className="w-6 h-6" />
+                  تواصل عبر واتساب
+                </a>
+              </Button>
+              
+              <Button 
+                size="lg" 
+                variant="outline"
+                className="text-lg px-8 py-6 gap-3 font-bold bg-white/10 backdrop-blur-md border-2 border-white text-white hover:bg-white hover:text-black shadow-2xl transition-all duration-300"
+                asChild
+              >
+                <a href="tel:0536986956">
+                  <Phone className="w-6 h-6" />
+                  اتصل الآن
+                </a>
+              </Button>
+            </div>
+          </div>
+        </div>
+        
+        {/* Decorative Elements */}
+        <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-white to-transparent"></div>
+      </section>
+
+      {/* Features Section */}
+      <section className="py-20 bg-gray-50">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-16 animate-fade-in-up">
+            <h2 className="text-4xl md:text-5xl font-black mb-4" style={{ color: '#d1a347' }}>
+              لماذا نحن الخيار الأفضل؟
+            </h2>
+            <div className="h-1 w-24 mx-auto rounded-full" style={{ backgroundColor: '#d1a347' }}></div>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {features.map((feature, index) => {
+              const Icon = feature.icon;
+              return (
+                <Card 
+                  key={index}
+                  className="p-8 text-center hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 border-2 hover:border-[#d1a347] animate-fade-in-up bg-white"
+                  style={{ animationDelay: `${index * 0.1}s` }}
+                >
+                  <div className="w-16 h-16 mx-auto mb-4 rounded-full flex items-center justify-center" style={{ backgroundColor: 'rgba(209, 163, 71, 0.1)' }}>
+                    <Icon className="w-8 h-8" style={{ color: '#d1a347' }} />
+                  </div>
+                  <h3 className="text-xl font-bold mb-3" style={{ color: '#d1a347' }}>
+                    {feature.title}
+                  </h3>
+                  <p className="text-gray-600 leading-relaxed">
+                    {feature.description}
+                  </p>
+                </Card>
+              );
+            })}
           </div>
         </div>
       </section>
 
-      {/* Main Image */}
-      <div className="container mx-auto px-4 mt-8 md:mt-12 animate-fade-in-up">
-        <Card className="p-0 bg-white hover:shadow-2xl transition-all duration-500 overflow-hidden">
-          <div className="relative w-full aspect-video">
-            <img 
-              src="/LaserShutters/1.webp" 
-              alt="سواتر ليزر حديثة وعصرية" 
-              className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
-            />
-          </div>
-        </Card>
-      </div>
-
       {/* Services Grid */}
-      <section className="py-16 md:py-20 bg-background">
+      <section className="py-20 bg-white">
         <div className="container mx-auto px-4">
-          <div className="text-center mb-12 animate-fade-in-up">
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-black text-primary mb-4">
-              أنواع سواتر الليزر
+          <div className="text-center mb-16 animate-fade-in-up">
+            <h2 className="text-4xl md:text-5xl font-black mb-4" style={{ color: '#d1a347' }}>
+              خدماتنا المتخصصة
             </h2>
-            <div className="h-1 w-24 bg-gradient-accent rounded-full mx-auto"></div>
+            <p className="text-xl text-gray-600 max-w-2xl mx-auto">
+              نقدم حلولًا متكاملة لجميع أنواع سواتر الليزر
+            </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
-            {services.map((service, index) => (
-              <Card 
-                key={index}
-                className="p-6 hover-lift border-2 hover:border-primary animate-fade-in-up bg-gradient-to-br from-primary via-primary/90 to-primary/80 text-white hover:shadow-2xl transition-all duration-500"
-                style={{ animationDelay: `${index * 0.1}s` }}
-              >
-                <h3 className="text-xl md:text-2xl font-bold text-white mb-3">
-                  {service.title}
-                </h3>
-                <p className="text-white/90 leading-relaxed">
-                  {service.description}
-                </p>
-              </Card>
-            ))}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {services.map((service, index) => {
+              return (
+                <Card 
+                  key={index}
+                  className="group p-8 hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 border-2 hover:border-[#d1a347] animate-fade-in-up overflow-hidden relative bg-white"
+                  style={{ animationDelay: `${index * 0.1}s` }}
+                >
+                  <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-[#d1a347]/10 to-transparent rounded-bl-full opacity-50 group-hover:opacity-100 transition-opacity"></div>
+                  
+                  <div className="relative">
+                    <h3 className="text-2xl font-bold mb-3" style={{ color: '#d1a347' }}>
+                      {service.title}
+                    </h3>
+                    
+                    <p className="text-gray-600 leading-relaxed">
+                      {service.description}
+                    </p>
+                  </div>
+                </Card>
+              );
+            })}
           </div>
-
-          {/* Company Info Section */}
-          <Card className="p-8 md:p-12 bg-gradient-to-br from-primary via-primary/90 to-primary/80 text-white mb-16 animate-fade-in-up hover:shadow-2xl transition-all duration-500">
-            <h2 className="text-3xl md:text-4xl font-black text-white mb-6 text-center">
-              سواتر ليزر في الرياض
-            </h2>
-            <p className="text-lg text-white/90 text-center leading-relaxed mb-8">
-              خدمات السواتر الحديثة - نقدم جميع أنواع <strong>سواتر الليزر</strong> بأشكال هندسية وتصاميم فنية مميزة تناسب مختلف الأذواق
-            </p>
-            <p className="text-base md:text-lg text-white/90 leading-relaxed">
-              نقدم في شركتنا أحدث تصاميم سواتر الليزر التي تجمع بين الجمال والوظيفية، باستخدام تقنيات القص بالليزر الدقيقة التي تتيح تنفيذ تصاميم معقدة وأنيقة. سواء كنت تبحث عن حلول للخصوصية أو إضافة لمسة جمالية لمبناك، فإن سواتر الليزر توفر الحل الأمثل.
-            </p>
-          </Card>
         </div>
       </section>
 
       {/* Detailed Services */}
-      <section className="py-16 md:py-20 bg-muted/30">
+      <section className="py-20 bg-gray-50">
         <div className="container mx-auto px-4">
-          <div className="text-center mb-12 animate-fade-in-up">
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-black text-primary mb-4">
-              خدماتنا في تركيب سواتر الليزر
+          <div className="text-center mb-16 animate-fade-in-up">
+            <h2 className="text-4xl md:text-5xl font-black mb-4" style={{ color: '#d1a347' }}>
+              تفاصيل خدماتنا
             </h2>
-            <div className="h-1 w-24 bg-gradient-accent rounded-full mx-auto"></div>
+            <div className="h-1 w-24 mx-auto rounded-full" style={{ backgroundColor: '#d1a347' }}></div>
           </div>
 
-          <div className="space-y-6 md:space-y-8">
+          <div className="space-y-8">
             {detailedServices.map((service, index) => (
               <Card 
                 key={index}
-                className="p-6 md:p-8 hover-lift animate-fade-in-up bg-gradient-to-br from-primary via-primary/90 to-primary/80 text-white hover:shadow-2xl transition-all duration-500"
+                className="overflow-hidden hover:shadow-2xl transition-all duration-500 animate-fade-in-up border-2 hover:border-[#d1a347] bg-white"
                 style={{ animationDelay: `${index * 0.1}s` }}
               >
-                <h3 className="text-2xl md:text-3xl font-bold text-white mb-4">
-                  {service.title}
-                </h3>
-                <p className="text-base md:text-lg text-white/90 leading-relaxed">
-                  {service.description}
-                </p>
-              </Card>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Features Section */}
-      <section className="py-16 md:py-20 bg-background">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-12 animate-fade-in-up">
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-black text-primary mb-4">
-              مميزات سواتر الليزر بالرياض
-            </h2>
-            <div className="h-1 w-24 bg-gradient-accent rounded-full mx-auto"></div>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {features.map((feature, index) => (
-              <Card 
-                key={index}
-                className="p-6 hover-lift animate-fade-in-up bg-gradient-to-br from-primary via-primary/90 to-primary/80 text-white hover:shadow-2xl transition-all duration-500"
-                style={{ animationDelay: `${index * 0.1}s` }}
-              >
-                <h3 className="text-xl md:text-2xl font-bold text-white mb-3">
-                  {feature.title}
-                </h3>
-                <p className="text-white/90 leading-relaxed">
-                  {feature.description}
-                </p>
-              </Card>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Installation Steps */}
-      <section className="py-16 md:py-20 bg-muted/30">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-12 animate-fade-in-up">
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-black text-primary mb-4">
-              خطوات تركيب ساتر الليزر
-            </h2>
-            <div className="h-1 w-24 bg-gradient-accent rounded-full mx-auto"></div>
-          </div>
-
-          <div className="space-y-6 max-w-4xl mx-auto">
-            {installationSteps.map((step, index) => (
-              <Card 
-                key={index}
-                className="p-6 md:p-8 hover-lift animate-fade-in-up bg-gradient-to-br from-primary via-primary/90 to-primary/80 text-white hover:shadow-2xl transition-all duration-500"
-                style={{ animationDelay: `${index * 0.1}s` }}
-              >
-                <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 rounded-full bg-accent flex items-center justify-center flex-shrink-0">
-                    <span className="text-white font-bold text-lg">{step.step}</span>
+                <div className="flex flex-col md:flex-row">
+                  <div className="md:w-1/2 relative overflow-hidden group">
+                    <img 
+                      src={service.image}
+                      alt={service.title}
+                      className="w-full h-64 md:h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                    <div className="absolute bottom-4 right-4 bg-white/90 backdrop-blur-sm px-4 py-2 rounded-full">
+                      <span className="font-bold" style={{ color: '#d1a347' }}>{index + 1}</span>
+                    </div>
                   </div>
-                  <div>
-                    <h3 className="text-xl md:text-2xl font-bold text-white mb-2">
-                      {step.title}
+                  
+                  <div className="md:w-1/2 p-8 md:p-12">
+                    <h3 className="text-3xl font-bold mb-4" style={{ color: '#d1a347' }}>
+                      {service.title}
                     </h3>
-                    <p className="text-base md:text-lg text-white/90 leading-relaxed">
-                      {step.description}
+                    <p className="text-lg text-gray-700 leading-relaxed">
+                      {service.description}
                     </p>
                   </div>
                 </div>
               </Card>
             ))}
           </div>
-
-          {/* Additional Image */}
-          <div className="mt-12 animate-fade-in-up">
-            <Card className="p-0 bg-white hover:shadow-2xl transition-all duration-500 overflow-hidden">
-              <div className="relative w-full aspect-video">
-                <img 
-                  src="/LaserShutters/2.webp" 
-                  alt="تركيب سواتر ليزر احترافية" 
-                  className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
-                />
-              </div>
-            </Card>
-          </div>
         </div>
       </section>
 
-      {/* Why Choose Us */}
-      <section className="py-16 md:py-20 bg-background">
+     
+      <section className="py-20 bg-gray-50">
         <div className="container mx-auto px-4">
-          <div className="text-center mb-12 animate-fade-in-up">
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-black text-primary mb-4">
-              لماذا تختار شركتنا لتركيب سواتر الليزر؟
+          <div className="text-center mb-16 animate-fade-in-up">
+            <h2 className="text-4xl md:text-5xl font-black mb-4" style={{ color: '#d1a347' }}>
+              خطوات تركيب ساتر الليزر
             </h2>
-            <div className="h-1 w-24 bg-gradient-accent rounded-full mx-auto"></div>
+            <div className="h-1 w-24 mx-auto rounded-full" style={{ backgroundColor: '#d1a347' }}></div>
           </div>
 
-          <div className="max-w-3xl mx-auto">
-            <Card className="p-8 md:p-12 bg-gradient-to-br from-primary via-primary/90 to-primary/80 text-white hover:shadow-2xl transition-all duration-500">
-              <ul className="space-y-4">
-                <li className="flex items-start gap-3">
-                  <CheckCircle2 className="w-6 h-6 text-accent flex-shrink-0 mt-1" />
-                  <span className="text-base md:text-lg text-white">خبرة طويلة في تركيب كافة أنواع سواتر الليزر</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <CheckCircle2 className="w-6 h-6 text-accent flex-shrink-0 mt-1" />
-                  <span className="text-base md:text-lg text-white">استخدام خامات عالية الجودة بتقنيات حديثة</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <CheckCircle2 className="w-6 h-6 text-accent flex-shrink-0 mt-1" />
-                  <span className="text-base md:text-lg text-white">تنفيذ دقيق وتصاميم فنية عصرية</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <CheckCircle2 className="w-6 h-6 text-accent flex-shrink-0 mt-1" />
-                  <span className="text-base md:text-lg text-white">أسعار تنافسية مع ضمان على العمل</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <CheckCircle2 className="w-6 h-6 text-accent flex-shrink-0 mt-1" />
-                  <span className="text-base md:text-lg text-white">سرعة في الإنجاز والتزام بالمواعيد</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <CheckCircle2 className="w-6 h-6 text-accent flex-shrink-0 mt-1" />
-                  <span className="text-base md:text-lg text-white">فريق عمل محترف متخصص في التنفيذ والالتزام بالمواعيد</span>
-                </li>
-              </ul>
-            </Card>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {installationSteps.map((step, index) => (
+              <Card 
+                key={index}
+                className="p-8 text-center hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 border-2 hover:border-[#d1a347] animate-fade-in-up bg-white"
+                style={{ animationDelay: `${index * 0.1}s` }}
+              >
+                <div className="w-16 h-16 mx-auto mb-4 rounded-full flex items-center justify-center" style={{ backgroundColor: 'rgba(209, 163, 71, 0.1)' }}>
+                  <span className="text-2xl font-bold" style={{ color: '#d1a347' }}>{step.step}</span>
+                </div>
+                <h3 className="text-xl font-bold mb-3" style={{ color: '#d1a347' }}>
+                  {step.title}
+                </h3>
+                <p className="text-gray-600 leading-relaxed">
+                  {step.description}
+                </p>
+              </Card>
+            ))}
           </div>
         </div>
       </section>
 
-      {/* FAQs */}
-      <section className="py-16 md:py-20 bg-muted/30">
+      {/* FAQs Section */}
+      <section className="py-20 bg-white">
         <div className="container mx-auto px-4">
-          <div className="text-center mb-12 animate-fade-in-up">
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-black text-primary mb-4">
+          <div className="text-center mb-16 animate-fade-in-up">
+            <h2 className="text-4xl md:text-5xl font-black mb-4" style={{ color: '#d1a347' }}>
               الأسئلة الشائعة
             </h2>
-            <div className="h-1 w-24 bg-gradient-accent rounded-full mx-auto"></div>
+            <div className="h-1 w-24 mx-auto rounded-full" style={{ backgroundColor: '#d1a347' }}></div>
           </div>
 
-          <div className="max-w-3xl mx-auto space-y-6">
+          <div className="max-w-4xl mx-auto space-y-6">
             {faqs.map((faq, index) => (
               <Card 
                 key={index}
-                className="p-6 md:p-8 hover-lift animate-fade-in-up bg-gradient-to-br from-primary via-primary/90 to-primary/80 text-white hover:shadow-2xl transition-all duration-500"
+                className="p-8 hover:shadow-2xl transition-all duration-500 hover:-translate-y-1 border-2 border-gray-200 hover:border-[#d1a347] animate-fade-in-up bg-white"
                 style={{ animationDelay: `${index * 0.1}s` }}
               >
-                <h3 className="text-xl md:text-2xl font-bold text-white mb-3">
+                <h3 className="text-xl font-bold mb-3" style={{ color: '#d1a347' }}>
                   {faq.question}
                 </h3>
-                <p className="text-base md:text-lg text-white/90 leading-relaxed">
+                <p className="text-gray-600 leading-relaxed">
                   {faq.answer}
                 </p>
               </Card>
@@ -399,42 +384,52 @@ const LaserShuttersPage = () => {
         </div>
       </section>
 
-      {/* Conclusion */}
-      <section className="py-16 md:py-20 bg-background">
-        <div className="container mx-auto px-4">
-          <Card className="p-8 md:p-12 max-w-4xl mx-auto animate-fade-in-up bg-gradient-to-br from-primary via-primary/90 to-primary/80 text-white hover:shadow-2xl transition-all duration-500">
-            <h2 className="text-3xl md:text-4xl font-black text-white mb-6 text-center">
-              خاتمة
+      {/* CTA Section */}
+      <section 
+        className="py-24 relative overflow-hidden"
+        style={{
+          backgroundImage: 'url(/LaserShutters1/1.webp)',
+          backgroundSize: 'cover',
+          backgroundPosition: 'center',
+          backgroundAttachment: 'fixed'
+        }}
+      >
+        <div className="absolute inset-0 bg-gradient-to-r from-black/90 via-black/80 to-black/70"></div>
+        
+        <div className="container mx-auto px-4 relative z-10">
+          <div className="max-w-4xl mx-auto text-center animate-fade-in-up">
+            <h2 className="text-4xl md:text-5xl font-black text-white mb-6">
+              جاهزون لتركيب ساتر الليزر الخاص بك؟
             </h2>
-            <p className="text-base md:text-lg text-white/90 leading-relaxed mb-8">
-              توفر <strong>سواتر الليزر بالرياض</strong> حلاً يجمع بين الجمال والخصوصية والصلابة، فهي الخيار الأمثل لتزيين واجهات الفلل والمنازل والمباني التجارية.
-              سواء كنت تبحث عن <strong>ساتر ليزر حديدي، ألمنيوم، أو زخرفي</strong>، فإننا نقدم لك <strong>أفضل الجودة العالية</strong> مع خدمة تركيب احترافية وسريعة.
+            <p className="text-xl text-white/90 mb-8 leading-relaxed">
+              تواصل معنا الآن للحصول على استشارة مجانية وعرض سعر مناسب يلبي احتياجاتك
             </p>
-          
-            <div className="flex flex-col sm:flex-row gap-4 justify-center pt-4">
+            
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button 
                 size="lg" 
-                className="text-lg px-8 py-6 gap-2 font-bold bg-blue-600 hover:bg-blue-700 text-white border-0 shadow-lg hover:shadow-xl transition-all duration-300"
+                className="text-lg px-10 py-7 gap-3 font-bold shadow-2xl hover:scale-105 transition-all duration-300"
+                style={{ backgroundColor: '#d1a347', color: '#fff' }}
                 asChild
               >
-                <a href="tel:0552132619">
-                  <Phone className="w-5 h-5" />
-                  اتصل الآن
+                <a href="https://wa.me/966536986956" target="_blank" rel="noopener noreferrer">
+                  <MessageCircle className="w-6 h-6" />
+                  تواصل عبر واتساب
                 </a>
               </Button>
               
               <Button 
                 size="lg" 
-                className="text-lg px-8 py-6 gap-2 font-bold bg-[#25D366] hover:bg-[#128C7E] text-white border-0 shadow-lg hover:shadow-xl transition-all duration-300"
+                className="text-lg px-10 py-7 gap-3 font-bold bg-white text-black hover:bg-gray-100 shadow-2xl transition-all duration-300"
                 asChild
               >
-                <a href="https://wa.me/966552132619" target="_blank" rel="noopener noreferrer">
-                  <MessageCircle className="w-5 h-5" />
-                  واتس آب
+                <a href="tel:0536986956">
+                  <Phone className="w-6 h-6" />
+                  0536986956
                 </a>
               </Button>
             </div>
-          </Card>
+          </div>
         </div>
       </section>
 

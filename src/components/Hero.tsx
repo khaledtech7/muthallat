@@ -30,9 +30,9 @@ export const Hero = () => {
                 style={{ backgroundColor: '#d1a347' }}
                 asChild
               >
-                <a href="tel:0552132619">
+                <a href="tel:0536986956">
                   <Phone className="w-5 h-5" />
-                  اطلب الآن: 0552132619
+                  اطلب الآن: 0536986956
                 </a>
               </Button>
               <Button 
@@ -42,7 +42,7 @@ export const Hero = () => {
                 style={{ borderColor: '#d1a347', color: '#d1a347' }}
                 asChild
               >
-                <a href="https://wa.me/966552132619" target="_blank" rel="noopener noreferrer">
+                <a href="https://wa.me/966536986956" target="_blank" rel="noopener noreferrer">
                   <MessageCircle className="w-5 h-5" />
                   واتس آب
                 </a>
@@ -60,7 +60,7 @@ export const Hero = () => {
               {/* Main Image Container */}
               <div className="relative bg-gradient-to-br from-background to-muted rounded-2xl overflow-hidden shadow-2xl border-4 border-primary/20 transform group-hover:scale-105 transition-all duration-500">
                 <img 
-                  src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=800"
+                  src="hero1/w.webp"
                   alt="مقاول مظلات وسندويش بانل"
                   className="w-full h-[400px] lg:h-[500px] object-cover transform group-hover:scale-110 transition-transform duration-700"
                   loading="eager"

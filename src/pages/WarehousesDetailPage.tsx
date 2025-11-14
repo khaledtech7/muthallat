@@ -44,17 +44,17 @@ const WarehousesDetailPage = () => {
     {
       title: "هناجر حديد",
       description: "نوفر هناجر حديد قوية ومصممة بأحدث التقنيات لتحمل الظروف المناخية المختلفة مع ضمان الجودة والمتانة. تُستخدم هناجر الحديد للمصانع، التخزين، والمشاريع الكبيرة.",
-      image: "/WarehousesDetail/1.webp"
+      image: "/WarehousesDetail1/2.webp"
     },
     {
       title: "هناجر شينكو",
       description: "هناجر شينكو تُعتبر من الحلول الاقتصادية والعملية، تتميز بالمتانة وخفة الوزن مع سرعة في التركيب. تُستخدم بشكل واسع في مزارع الدواجن والحظائر.",
-      image: "/WarehousesDetail/2.webp"
+      image: "/WarehousesDetail1/3.webp"
     },
     {
       title: "ساندوتش بانل",
       description: "نقوم بتركيب هناجر ساندوتش بانل التي توفر عزلًا حراريًا وصوتيًا عالي الجودة، ما يجعلها مناسبة للمصانع ومحطات البنزين التي تتطلب حماية إضافية من الحرارة.",
-      image: "/WarehousesDetail/1.webp"
+      image: "/WarehousesDetail1/4.webp"
     },
   ];
 
@@ -89,7 +89,7 @@ const WarehousesDetailPage = () => {
       <section 
         className="relative pt-32 pb-24 overflow-hidden"
         style={{
-          backgroundImage: 'url(/WarehousesDetail/1.webp)',
+          backgroundImage: 'url(/WarehousesDetail1/1.webp)',
           backgroundSize: 'cover',
           backgroundPosition: 'center',
           backgroundAttachment: 'fixed'
@@ -105,7 +105,7 @@ const WarehousesDetailPage = () => {
             </div>
             
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-black mb-6 leading-tight text-white drop-shadow-lg">
-              شركة هناجر ومستودعات
+               هناجر ومستودعات
               <span className="block mt-2" style={{ color: '#d1a347' }}>بالرياض</span>
             </h1>
             
@@ -120,7 +120,7 @@ const WarehousesDetailPage = () => {
                 style={{ backgroundColor: '#d1a347', borderColor: '#d1a347', color: '#fff' }}
                 asChild
               >
-                <a href="https://wa.me/966552132619" target="_blank" rel="noopener noreferrer">
+                <a href="https://wa.me/966536986956" target="_blank" rel="noopener noreferrer">
                   <MessageCircle className="w-6 h-6" />
                   تواصل عبر واتساب
                 </a>
@@ -132,7 +132,7 @@ const WarehousesDetailPage = () => {
                 className="text-lg px-8 py-6 gap-3 font-bold bg-white/10 backdrop-blur-md border-2 border-white text-white hover:bg-white hover:text-black shadow-2xl transition-all duration-300"
                 asChild
               >
-                <a href="tel:0552132619">
+                <a href="tel:0536986956">
                   <Phone className="w-6 h-6" />
                   اتصل الآن
                 </a>
@@ -268,7 +268,7 @@ const WarehousesDetailPage = () => {
       <section 
         className="py-24 relative overflow-hidden"
         style={{
-          backgroundImage: 'url(/WarehousesDetail/2.webp)',
+          backgroundImage: 'url(/WarehousesDetail1/1.webp)',
           backgroundSize: 'cover',
           backgroundPosition: 'center',
           backgroundAttachment: 'fixed'
@@ -292,7 +292,7 @@ const WarehousesDetailPage = () => {
                 style={{ backgroundColor: '#d1a347', color: '#fff' }}
                 asChild
               >
-                <a href="https://wa.me/966552132619" target="_blank" rel="noopener noreferrer">
+                <a href="https://wa.me/966536986956" target="_blank" rel="noopener noreferrer">
                   <MessageCircle className="w-6 h-6" />
                   تواصل عبر واتساب
                 </a>
@@ -303,9 +303,9 @@ const WarehousesDetailPage = () => {
                 className="text-lg px-10 py-7 gap-3 font-bold bg-white text-black hover:bg-gray-100 shadow-2xl transition-all duration-300"
                 asChild
               >
-                <a href="tel:0552132619">
+                <a href="tel:0536986956">
                   <Phone className="w-6 h-6" />
-                  0552132619
+                  0536986956
                 </a>
               </Button>
             </div>

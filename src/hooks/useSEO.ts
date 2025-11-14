@@ -14,8 +14,8 @@ export const useSEO = ({
   title,
   description,
   keywords,
-  image = 'https://muqwilhangars.com/icon/icon.webp',
-  url = 'https://muqwilhangars.com',
+  image = 'https://muthallat.com/icon1/icon.webp',
+  url = 'https://muthallat.com',
   type = 'website',
   structuredData,
 }: SEOProps) => {
@@ -57,6 +57,13 @@ export const useSEO = ({
     updateMetaTag('twitter:title', title);
     updateMetaTag('twitter:description', description);
     updateMetaTag('twitter:image', image);
+    updateMetaTag('twitter:site', '@muthallat');
+    updateMetaTag('twitter:creator', '@muthallat');
+    
+    // Additional SEO Meta Tags
+    updateMetaTag('theme-color', '#d1a347');
+    updateMetaTag('apple-mobile-web-app-capable', 'yes');
+    updateMetaTag('apple-mobile-web-app-status-bar-style', 'black-translucent');
 
     // Canonical URL
     let canonical = document.querySelector('link[rel="canonical"]') as HTMLLinkElement;

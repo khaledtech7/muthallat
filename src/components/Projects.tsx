@@ -5,51 +5,60 @@ import { Link } from "react-router-dom";
 
 const projects = [
   {
-    title: "شركة هناجر ومستودعات بالرياض تركيب جميع أنواع الهناجر بجودة عالية وأقل الأسعار",
-    description: "شركة هناجر ومستودعات بالرياض تركيب جميع أنواع الهناجر بجودة عالية وأقل الأسعار نحن في…",
-        image: "/projects/1.webp",
+    title: " هناجر ومستودعات بالرياض تركيب جميع أنواع الهناجر بجودة عالية وأقل الأسعار",
+    description: " هناجر ومستودعات بالرياض تركيب جميع أنواع الهناجر بجودة عالية وأقل الأسعار نحن في…",
+        image: "/projects1/1.webp",
     link: "/warehouses-detail",
   },
   {
     title: "تكسيات بديل الخشب في الرياض",
     description: "تكسيات بديل الخشب في الرياض: الحل العصري للجمال والمتانة تكسيات بديل الخشب أصبحت اليوم من…",
-    image: "/projects/2.webp",
+    image: "/projects1/2.webp",
         link: "/cladding-detail",
   },
   {
     title: "ساندوتش بانل الرياض أفضل حلول العزل والبناء بسعر المتر المثالي",
     description: "ساندوتش بانل الرياض أفضل حلول العزل والبناء بسعر المتر المثالي الساندوتش بانل في الرياض…",
-    image: "/projects/3.webp",
+    image: "/projects1/3.webp",
         link: "/sandwich-panel-detail",
   },
   {
     title: "تحويش أراضي الرياض حماية وترسيم بأعلى جودة",
     description: "تحويش أراضي الرياض: حماية وترسيم بأعلى جودة تحويش أراضي الرياض هو الخطوة الأولى التي تضمن…",
-    image: "/projects/4.webp",
+    image: "/projects1/4.webp",
         link: "/fencing-detail",
   },
   {
     title: "تلبيس أبواب بديل الخشب في الرياض",
     description: "تلبيس أبواب بديل الخشب في الرياض: اجعل باب منزلك عامرًا بالفن والأناقة يُعتبر تلبيس الأبواب…",
-    image: "/projects/5.webp",
+    image: "/projects1/5.webp",
     link: "/doors-detail",
   },
   {
     title: "سواتر الرياض تركيب سواتر قماش وحديد جودة عالية",
     description: "سواتر الرياض: تركيب سواتر قماش وحديد وبلاستيك وخشب بأعلى جودة تُعتبر سواتر الرياض من أهم…",
 
-    image: "/projects/6.webp", link: "/shutters-detail",  },
+    image: "/projects1/6.webp", 
+    link: "/shutters-detail",  },
   {
     title: "مظلات سيارات الرياض أفضل مظلات سيارات متحركة",
     description: "مظلات سيارات الرياض: أفضل مظلات سيارات متحركة وحديد ومودرن بأسعار تنافسية تُعتبر مظلات سيارات الرياض…",
-    image: "/projects/7.webp", link: "/canopies-detail",
+    image: "/projects1/7.webp", 
+    link: "/canopies-detail",
   },
   {
     title: "ساتر ليزر الرياض أحدث تصاميم سواتر الليزر العصرية",
     description: "ساتر ليزر الرياض: أحدث تصاميم سواتر الليزر العصرية بتقنيات القص الدقيقة. نوفر سواتر ليزر حديدية وألمنيوم…",
-    image: "/projects/9.webp", 
+    image: "/projects1/8.webp", 
     link: "/LaserShutters-detail",
   },
+  {
+    title: "برجولات وتلبيسات خشبية الرياض تصميمات طبيعية تمنح الدفء والجمال",
+    description: "برجولات وتلبيسات خشبية الرياض: حلول طبيعية تضيف الأناقة والدفء لمساحاتك. نوفر برجولات خشبية خارجية وداخلية…",
+    image: "/projects1/9.webp", 
+    link: "/woodcladding-detail",
+  }
+
 
 ];
 
@@ -67,11 +76,12 @@ export const Projects = () => {
       </div>
 
       <div className="container relative z-10 mx-auto px-4">
-        <div className="text-center mb-16 animate-fade-in-up">
-          <h2 className="text-4xl md:text-5xl font-black text-primary-foreground mb-4 text-shadow">
-            من أعمالنا
-          </h2>
-        </div>
+  <div className="text-center mb-16 animate-fade-in-up">
+    <h2 className="text-4xl md:text-5xl font-black mb-4 text-shadow" style={{ color: '#D1A347' }}>
+      من أعمالنا
+    </h2>
+  </div>
+
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {projects.map((project, index) => {
